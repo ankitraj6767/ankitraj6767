@@ -1,6 +1,6 @@
 {
   "username": "ankitraj6767",
-  "generated_at_utc": "2026-11-25 02:25:53",
+  "generated_at_utc": "2026-11-30 09:27:21",
   "source": {
     "languages": "GitHub REST languages endpoint",
     "stack_signals": "Detected from package.json, pubspec.yaml, pom.xml, Gradle, Docker, and Supabase files"
@@ -8,6 +8,59 @@
   "includes_private_token": false,
   "note": "Dart/Flutter private repos require PROFILE_STATS_TOKEN. Spring Boot is a framework signal, not a language byte category.",
   "counted_repositories": [
+    {
+      "name": "ankitraj6767/nexora",
+      "private": false,
+      "pushed_at": "2026-11-30T09:03:52Z",
+      "bytes": 17764708,
+      "languages": {
+        "Java": 9658602,
+        "TypeScript": 3996957,
+        "Dart": 2601314,
+        "Shell": 936483,
+        "HCL": 267322,
+        "PLpgSQL": 148190,
+        "JavaScript": 120735,
+        "Python": 17948,
+        "CSS": 13173,
+        "HTML": 1531,
+        "Ruby": 1389,
+        "Swift": 900,
+        "Kotlin": 126,
+        "Objective-C": 38
+      },
+      "stack_signals": [
+        "Docker",
+        "PostgreSQL",
+        "React",
+        "Spring Boot"
+      ]
+    },
+    {
+      "name": "ankitraj6767/Eduverse",
+      "private": false,
+      "pushed_at": "2026-11-30T09:13:38Z",
+      "bytes": 12432220,
+      "languages": {
+        "TypeScript": 4411161,
+        "Dart": 2904784,
+        "Java": 2901052,
+        "JavaScript": 1077966,
+        "PLpgSQL": 744987,
+        "Python": 185897,
+        "Shell": 153780,
+        "CSS": 41290,
+        "Swift": 5064,
+        "Dockerfile": 3846,
+        "Kotlin": 2355,
+        "Objective-C": 38
+      },
+      "stack_signals": [
+        "Docker",
+        "PostgreSQL",
+        "React"
+      ]
+    },
     {
       "name": "ankitraj6767/bitesbox",
       "private": false,
@@ -65,12 +118,12 @@
     {
       "name": "ankitraj6767/admissionsathi",
       "private": false,
-      "pushed_at": "2026-10-21T08:13:36Z",
-      "bytes": 3325601,
+      "pushed_at": "2026-11-30T03:15:22Z",
+      "bytes": 3463817,
       "languages": {
-        "TypeScript": 3302166,
+        "TypeScript": 3437000,
         "CSS": 13874,
-        "JavaScript": 6719,
+        "JavaScript": 10101,
         "Shell": 2842
       },
       "stack_signals": [
@@ -79,58 +132,41 @@
         "React",
         "Tailwind CSS"
       ]
-    },
-    {
-      "name": "ankitraj6767/novamart",
-      "private": false,
-      "pushed_at": "2026-08-27T05:36:25Z",
-      "bytes": 2160020,
-      "languages": {
-        "TypeScript": 1358863,
-        "PLpgSQL": 693871,
-        "Dart": 56734,
-        "JavaScript": 46283,
-        "Shell": 2795,
-        "CSS": 951,
-        "Kotlin": 523
-      },
-      "stack_signals": [
-        "Flutter",
-        "Next.js",
-        "PostgreSQL",
-        "React",
-        "Supabase"
-      ]
     }
   ],
-  "total_language_bytes": 12312859,
+  "total_language_bytes": 40487983,
   "languages": {
-    "TypeScript": 6784237,
-    "Dart": 2821919,
-    "PLpgSQL": 2280648,
-    "HTML": 130745,
-    "JavaScript": 101755,
-    "CSS": 45196,
-    "Shell": 36117,
-    "Python": 33229,
+    "TypeScript": 13968326,
+    "Java": 12559654,
+    "Dart": 8271283,
+    "PLpgSQL": 2479954,
+    "JavaScript": 1257555,
+    "Shell": 1123585,
+    "HCL": 267322,
+    "Python": 237074,
+    "HTML": 132276,
+    "CSS": 98708,
     "C++": 29688,
     "CMake": 20658,
     "PowerShell": 16560,
-    "Swift": 5303,
-    "Ruby": 4089,
+    "Swift": 11267,
+    "Ruby": 5478,
+    "Dockerfile": 3846,
+    "Kotlin": 2983,
     "C": 1488,
-    "Kotlin": 1025,
-    "Batchfile": 126,
-    "Objective-C": 76
+    "Objective-C": 152,
+    "Batchfile": 126
   },
   "stack_signals": {
-    "React": 4,
-    "PostgreSQL": 3,
-    "Supabase": 3,
-    "Flutter": 2,
-    "Next.js": 2,
+    "React": 5,
+    "PostgreSQL": 4,
+    "Docker": 2,
+    "Supabase": 2,
+    "Flutter": 1,
     "MongoDB": 1,
+    "Next.js": 1,
     "Razorpay": 1,
+    "Spring Boot": 1,
     "Tailwind CSS": 1
   }
 }

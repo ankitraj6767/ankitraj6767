@@ -1,6 +1,6 @@
 {
   "username": "ankitraj6767",
-  "generated_at_utc": "2026-12-03 21:24:04",
+  "generated_at_utc": "2026-12-04 17:20:52",
   "source": {
     "languages": "GitHub REST languages endpoint",
     "stack_signals": "Detected from package.json, pubspec.yaml, pom.xml, Gradle, Docker, and Supabase files"
@@ -11,13 +11,13 @@
     {
       "name": "ankitraj6767/Eduverse",
       "private": false,
-      "pushed_at": "2026-12-03T21:11:43Z",
-      "bytes": 15069424,
+      "pushed_at": "2026-12-04T16:57:54Z",
+      "bytes": 15747699,
       "languages": {
-        "TypeScript": 6475400,
-        "Dart": 3171210,
-        "Java": 2961282,
-        "JavaScript": 1153725,
+        "TypeScript": 6811431,
+        "Dart": 3321644,
+        "Java": 3142777,
+        "JavaScript": 1164040,
         "PLpgSQL": 744987,
         "Python": 332691,
         "Shell": 175960,
@@ -36,17 +36,17 @@
     {
       "name": "ankitraj6767/nexora",
       "private": false,
-      "pushed_at": "2026-12-03T20:36:20Z",
-      "bytes": 18190476,
+      "pushed_at": "2026-12-04T13:04:17Z",
+      "bytes": 18233744,
       "languages": {
-        "Java": 9669914,
-        "TypeScript": 4399654,
+        "Java": 9673628,
+        "TypeScript": 4418036,
         "Dart": 2601314,
-        "Shell": 940365,
+        "Shell": 945987,
         "HCL": 267322,
         "PLpgSQL": 148190,
-        "JavaScript": 120735,
-        "Python": 25825,
+        "JavaScript": 121825,
+        "Python": 40285,
         "CSS": 13173,
         "HTML": 1531,
         "Ruby": 1389,
@@ -61,31 +61,139 @@
         "React",
         "Spring Boot"
       ]
+    },
+    {
+      "name": "ankitraj6767/bitesbox",
+      "private": false,
+      "pushed_at": "2026-10-25T04:52:48Z",
+      "bytes": 5058650,
+      "languages": {
+        "TypeScript": 2107436,
+        "Dart": 1444292,
+        "PLpgSQL": 1383746,
+        "JavaScript": 48753,
+        "CSS": 30371,
+        "Python": 24596,
+        "Shell": 16090,
+        "Swift": 1803,
+        "Ruby": 1401,
+        "Kotlin": 124,
+        "Objective-C": 38
+      },
+      "stack_signals": [
+        "PostgreSQL",
+        "Razorpay",
+        "React",
+        "Supabase"
+      ]
+    },
+    {
+      "name": "ankitraj6767/ledgerpro",
+      "private": false,
+      "pushed_at": "2026-10-22T03:12:30Z",
+      "bytes": 1768588,
+      "languages": {
+        "Dart": 1320893,
+        "PLpgSQL": 203031,
+        "HTML": 130745,
+        "C++": 29688,
+        "CMake": 20658,
+        "PowerShell": 16560,
+        "TypeScript": 15772,
+        "Shell": 14390,
+        "Python": 8633,
+        "Swift": 3500,
+        "Ruby": 2688,
+        "C": 1488,
+        "Kotlin": 378,
+        "Batchfile": 126,
+        "Objective-C": 38
+      },
+      "stack_signals": [
+        "Flutter",
+        "PostgreSQL",
+        "React",
+        "Supabase"
+      ]
+    },
+    {
+      "name": "ankitraj6767/novamart",
+      "private": false,
+      "pushed_at": "2026-08-27T05:36:25Z",
+      "bytes": 2160020,
+      "languages": {
+        "TypeScript": 1358863,
+        "PLpgSQL": 693871,
+        "Dart": 56734,
+        "JavaScript": 46283,
+        "Shell": 2795,
+        "CSS": 951,
+        "Kotlin": 523
+      },
+      "stack_signals": [
+        "Flutter",
+        "Next.js",
+        "PostgreSQL",
+        "React",
+        "Supabase"
+      ]
+    },
+    {
+      "name": "ankitraj6767/non-veg-junction",
+      "private": false,
+      "pushed_at": "2026-09-04T17:37:08Z",
+      "bytes": 2562807,
+      "languages": {
+        "Dart": 1564449,
+        "PLpgSQL": 886666,
+        "TypeScript": 81172,
+        "Shell": 20885,
+        "Ruby": 2782,
+        "Kotlin": 2563,
+        "HTML": 2414,
+        "Swift": 1800,
+        "Objective-C": 76
+      },
+      "stack_signals": [
+        "Flutter",
+        "PostgreSQL",
+        "Razorpay",
+        "React",
+        "Supabase"
+      ]
     }
   ],
-  "total_language_bytes": 33259900,
+  "total_language_bytes": 45531508,
   "languages": {
-    "Java": 12631196,
-    "TypeScript": 10875054,
-    "Dart": 5772524,
-    "JavaScript": 1274460,
-    "Shell": 1116325,
-    "PLpgSQL": 893177,
-    "Python": 358516,
+    "TypeScript": 14792710,
+    "Java": 12816405,
+    "Dart": 10309326,
+    "PLpgSQL": 4060491,
+    "JavaScript": 1380901,
+    "Shell": 1176107,
+    "Python": 406205,
     "HCL": 267322,
-    "CSS": 56039,
-    "Swift": 5964,
+    "HTML": 134690,
+    "CSS": 87361,
+    "C++": 29688,
+    "CMake": 20658,
+    "PowerShell": 16560,
+    "Swift": 13067,
+    "Ruby": 8260,
+    "Kotlin": 6069,
     "Dockerfile": 3846,
-    "Kotlin": 2481,
-    "HTML": 1531,
-    "Ruby": 1389,
-    "Objective-C": 76
+    "C": 1488,
+    "Objective-C": 228,
+    "Batchfile": 126
   },
   "stack_signals": {
+    "PostgreSQL": 6,
+    "React": 6,
+    "Supabase": 4,
+    "Flutter": 3,
     "Docker": 2,
-    "PostgreSQL": 2,
-    "React": 2,
-    "Next.js": 1,
+    "Next.js": 2,
+    "Razorpay": 2,
     "Spring Boot": 1
   }
 }

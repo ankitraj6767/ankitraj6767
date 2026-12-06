@@ -1,6 +1,6 @@
 {
   "username": "ankitraj6767",
-  "generated_at_utc": "2026-12-06 15:20:50",
+  "generated_at_utc": "2026-12-06 16:20:39",
   "source": {
     "languages": "GitHub REST languages endpoint",
     "stack_signals": "Detected from package.json, pubspec.yaml, pom.xml, Gradle, Docker, and Supabase files"
@@ -27,10 +27,10 @@
       "name": "ankitraj6767/Eduverse",
       "private": false,
       "pushed_at": "2026-12-06T14:30:00Z",
-      "bytes": 17252308,
+      "bytes": 17254839,
       "languages": {
         "TypeScript": 7459039,
-        "Dart": 3857652,
+        "Dart": 3860183,
         "Java": 3404871,
         "JavaScript": 1218306,
         "PLpgSQL": 745389,
@@ -132,11 +132,11 @@
       ]
     }
   ],
-  "total_language_bytes": 42454364,
+  "total_language_bytes": 42456895,
   "languages": {
     "TypeScript": 14128047,
     "Java": 13078499,
-    "Dart": 9224151,
+    "Dart": 9226682,
     "PLpgSQL": 2480356,
     "JavaScript": 1389235,
     "Shell": 1155468,

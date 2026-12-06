@@ -1,6 +1,6 @@
 {
   "username": "ankitraj6767",
-  "generated_at_utc": "2026-12-04 17:20:52",
+  "generated_at_utc": "2026-12-06 12:24:48",
   "source": {
     "languages": "GitHub REST languages endpoint",
     "stack_signals": "Detected from package.json, pubspec.yaml, pom.xml, Gradle, Docker, and Supabase files"
@@ -9,19 +9,34 @@
   "note": "Dart/Flutter private repos require PROFILE_STATS_TOKEN. Spring Boot is a framework signal, not a language byte category.",
   "counted_repositories": [
     {
+      "name": "ankitraj6767/ankitraj_portfolio",
+      "private": false,
+      "pushed_at": "2026-12-05T23:18:08Z",
+      "bytes": 119782,
+      "languages": {
+        "TypeScript": 108684,
+        "CSS": 10747,
+        "JavaScript": 351
+      },
+      "stack_signals": [
+        "Next.js",
+        "React"
+      ]
+    },
+    {
       "name": "ankitraj6767/Eduverse",
       "private": false,
-      "pushed_at": "2026-12-04T16:57:54Z",
-      "bytes": 15747699,
+      "pushed_at": "2026-12-06T12:05:02Z",
+      "bytes": 17216696,
       "languages": {
-        "TypeScript": 6811431,
-        "Dart": 3321644,
-        "Java": 3142777,
-        "JavaScript": 1164040,
-        "PLpgSQL": 744987,
-        "Python": 332691,
-        "Shell": 175960,
-        "CSS": 42866,
+        "TypeScript": 7455295,
+        "Dart": 3825784,
+        "Java": 3404871,
+        "JavaScript": 1218306,
+        "PLpgSQL": 745389,
+        "Python": 335708,
+        "Shell": 176789,
+        "CSS": 43251,
         "Swift": 5064,
         "Dockerfile": 3846,
         "Kotlin": 2355,
@@ -36,13 +51,13 @@
     {
       "name": "ankitraj6767/nexora",
       "private": false,
-      "pushed_at": "2026-12-04T13:04:17Z",
-      "bytes": 18233744,
+      "pushed_at": "2026-12-06T09:34:15Z",
+      "bytes": 18255036,
       "languages": {
         "Java": 9673628,
-        "TypeScript": 4418036,
+        "TypeScript": 4437116,
         "Dart": 2601314,
-        "Shell": 945987,
+        "Shell": 948199,
         "HCL": 267322,
         "PLpgSQL": 148190,
         "JavaScript": 121825,
@@ -115,85 +130,39 @@
         "React",
         "Supabase"
       ]
-    },
-    {
-      "name": "ankitraj6767/novamart",
-      "private": false,
-      "pushed_at": "2026-08-27T05:36:25Z",
-      "bytes": 2160020,
-      "languages": {
-        "TypeScript": 1358863,
-        "PLpgSQL": 693871,
-        "Dart": 56734,
-        "JavaScript": 46283,
-        "Shell": 2795,
-        "CSS": 951,
-        "Kotlin": 523
-      },
-      "stack_signals": [
-        "Flutter",
-        "Next.js",
-        "PostgreSQL",
-        "React",
-        "Supabase"
-      ]
-    },
-    {
-      "name": "ankitraj6767/non-veg-junction",
-      "private": false,
-      "pushed_at": "2026-09-04T17:37:08Z",
-      "bytes": 2562807,
-      "languages": {
-        "Dart": 1564449,
-        "PLpgSQL": 886666,
-        "TypeScript": 81172,
-        "Shell": 20885,
-        "Ruby": 2782,
-        "Kotlin": 2563,
-        "HTML": 2414,
-        "Swift": 1800,
-        "Objective-C": 76
-      },
-      "stack_signals": [
-        "Flutter",
-        "PostgreSQL",
-        "Razorpay",
-        "React",
-        "Supabase"
-      ]
     }
   ],
-  "total_language_bytes": 45531508,
+  "total_language_bytes": 42418752,
   "languages": {
-    "TypeScript": 14792710,
-    "Java": 12816405,
-    "Dart": 10309326,
-    "PLpgSQL": 4060491,
-    "JavaScript": 1380901,
-    "Shell": 1176107,
-    "Python": 406205,
+    "TypeScript": 14124303,
+    "Java": 13078499,
+    "Dart": 9192283,
+    "PLpgSQL": 2480356,
+    "JavaScript": 1389235,
+    "Shell": 1155468,
+    "Python": 409222,
     "HCL": 267322,
-    "HTML": 134690,
-    "CSS": 87361,
+    "HTML": 132276,
+    "CSS": 97542,
     "C++": 29688,
     "CMake": 20658,
     "PowerShell": 16560,
-    "Swift": 13067,
-    "Ruby": 8260,
-    "Kotlin": 6069,
+    "Swift": 11267,
+    "Ruby": 5478,
     "Dockerfile": 3846,
+    "Kotlin": 2983,
     "C": 1488,
-    "Objective-C": 228,
+    "Objective-C": 152,
     "Batchfile": 126
   },
   "stack_signals": {
-    "PostgreSQL": 6,
-    "React": 6,
-    "Supabase": 4,
-    "Flutter": 3,
+    "React": 5,
+    "PostgreSQL": 4,
     "Docker": 2,
     "Next.js": 2,
-    "Razorpay": 2,
+    "Supabase": 2,
+    "Flutter": 1,
+    "Razorpay": 1,
     "Spring Boot": 1
   }
 }

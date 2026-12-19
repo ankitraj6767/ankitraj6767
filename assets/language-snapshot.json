@@ -1,6 +1,6 @@
 {
   "username": "ankitraj6767",
-  "generated_at_utc": "2026-12-19 13:20:18",
+  "generated_at_utc": "2026-12-19 23:20:46",
   "source": {
     "languages": "GitHub REST languages endpoint",
     "stack_signals": "Detected from package.json, pubspec.yaml, pom.xml, Gradle, Docker, and Supabase files"
@@ -101,137 +101,33 @@
         "React",
         "Supabase"
       ]
-    },
-    {
-      "name": "ankitraj6767/non-veg-junction",
-      "private": false,
-      "pushed_at": "2026-09-04T17:37:08Z",
-      "bytes": 2562807,
-      "languages": {
-        "Dart": 1564449,
-        "PLpgSQL": 886666,
-        "TypeScript": 81172,
-        "Shell": 20885,
-        "Ruby": 2782,
-        "Kotlin": 2563,
-        "HTML": 2414,
-        "Swift": 1800,
-        "Objective-C": 76
-      },
-      "stack_signals": [
-        "Flutter",
-        "PostgreSQL",
-        "Razorpay",
-        "React",
-        "Supabase"
-      ]
-    },
-    {
-      "name": "ankitraj6767/ShopHub",
-      "private": false,
-      "pushed_at": "2026-11-11T10:03:47Z",
-      "bytes": 1921905,
-      "languages": {
-        "JavaScript": 1915427,
-        "CSS": 6090,
-        "HTML": 388
-      },
-      "stack_signals": [
-        "MongoDB",
-        "Node.js / Express",
-        "React"
-      ]
-    },
-    {
-      "name": "ankitraj6767/Ankit-PortFolio",
-      "private": false,
-      "pushed_at": "2026-05-06T11:38:48Z",
-      "bytes": 132505,
-      "languages": {
-        "JavaScript": 101655,
-        "CSS": 22737,
-        "HTML": 8113
-      },
-      "stack_signals": [
-        "React",
-        "Tailwind CSS"
-      ]
-    },
-    {
-      "name": "ankitraj6767/partofspeech",
-      "private": false,
-      "pushed_at": "2026-04-25T00:33:01Z",
-      "bytes": 412964,
-      "languages": {
-        "HTML": 378220,
-        "CSS": 17862,
-        "Shell": 8883,
-        "JavaScript": 7999
-      },
-      "stack_signals": []
-    },
-    {
-      "name": "ankitraj6767/weatherApplication",
-      "private": false,
-      "pushed_at": "2026-01-25T18:07:41Z",
-      "bytes": 167865,
-      "languages": {
-        "TypeScript": 163589,
-        "CSS": 3717,
-        "JavaScript": 559
-      },
-      "stack_signals": [
-        "Next.js",
-        "React",
-        "Tailwind CSS"
-      ]
-    },
-    {
-      "name": "ankitraj6767/translator",
-      "private": false,
-      "pushed_at": "2026-01-24T18:20:42Z",
-      "bytes": 609961,
-      "languages": {
-        "TypeScript": 596209,
-        "CSS": 9200,
-        "JavaScript": 4552
-      },
-      "stack_signals": [
-        "Next.js",
-        "React",
-        "Tailwind CSS"
-      ]
     }
   ],
-  "total_language_bytes": 51574807,
+  "total_language_bytes": 45766800,
   "languages": {
-    "TypeScript": 16774856,
+    "TypeScript": 15933886,
     "Java": 13351622,
-    "Dart": 12256617,
-    "JavaScript": 3478312,
-    "PLpgSQL": 3163991,
-    "Shell": 1202502,
+    "Dart": 10692168,
+    "PLpgSQL": 2277325,
+    "JavaScript": 1448120,
+    "Shell": 1172734,
     "Python": 506934,
-    "HTML": 390666,
     "HCL": 267322,
-    "CSS": 157642,
-    "Swift": 9567,
-    "Ruby": 5572,
-    "Kotlin": 5168,
+    "CSS": 98036,
+    "Swift": 7767,
     "Dockerfile": 3846,
-    "Objective-C": 190
+    "Ruby": 2790,
+    "Kotlin": 2605,
+    "HTML": 1531,
+    "Objective-C": 114
   },
   "stack_signals": {
-    "React": 9,
-    "Next.js": 4,
-    "PostgreSQL": 4,
-    "Tailwind CSS": 3,
+    "React": 4,
+    "PostgreSQL": 3,
     "Docker": 2,
-    "Razorpay": 2,
-    "Supabase": 2,
-    "Flutter": 1,
-    "MongoDB": 1,
-    "Node.js / Express": 1,
-    "Spring Boot": 1
+    "Next.js": 2,
+    "Razorpay": 1,
+    "Spring Boot": 1,
+    "Supabase": 1
   }
 }

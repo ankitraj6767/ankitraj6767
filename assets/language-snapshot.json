@@ -1,6 +1,6 @@
 {
   "username": "ankitraj6767",
-  "generated_at_utc": "2026-12-19 23:20:46",
+  "generated_at_utc": "2026-12-20 01:20:10",
   "source": {
     "languages": "GitHub REST languages endpoint",
     "stack_signals": "Detected from package.json, pubspec.yaml, pom.xml, Gradle, Docker, and Supabase files"
@@ -101,33 +101,68 @@
         "React",
         "Supabase"
       ]
+    },
+    {
+      "name": "ankitraj6767/ledgerpro",
+      "private": false,
+      "pushed_at": "2026-12-16T14:52:09Z",
+      "bytes": 1838000,
+      "languages": {
+        "Dart": 1390305,
+        "PLpgSQL": 203031,
+        "HTML": 130745,
+        "C++": 29688,
+        "CMake": 20658,
+        "PowerShell": 16560,
+        "TypeScript": 15772,
+        "Shell": 14390,
+        "Python": 8633,
+        "Swift": 3500,
+        "Ruby": 2688,
+        "C": 1488,
+        "Kotlin": 378,
+        "Batchfile": 126,
+        "Objective-C": 38
+      },
+      "stack_signals": [
+        "Flutter",
+        "PostgreSQL",
+        "React",
+        "Supabase"
+      ]
     }
   ],
-  "total_language_bytes": 45766800,
+  "total_language_bytes": 47604800,
   "languages": {
-    "TypeScript": 15933886,
+    "TypeScript": 15949658,
     "Java": 13351622,
-    "Dart": 10692168,
-    "PLpgSQL": 2277325,
+    "Dart": 12082473,
+    "PLpgSQL": 2480356,
     "JavaScript": 1448120,
-    "Shell": 1172734,
-    "Python": 506934,
+    "Shell": 1187124,
+    "Python": 515567,
     "HCL": 267322,
+    "HTML": 132276,
     "CSS": 98036,
-    "Swift": 7767,
+    "C++": 29688,
+    "CMake": 20658,
+    "PowerShell": 16560,
+    "Swift": 11267,
+    "Ruby": 5478,
     "Dockerfile": 3846,
-    "Ruby": 2790,
-    "Kotlin": 2605,
-    "HTML": 1531,
-    "Objective-C": 114
+    "Kotlin": 2983,
+    "C": 1488,
+    "Objective-C": 152,
+    "Batchfile": 126
   },
   "stack_signals": {
-    "React": 4,
-    "PostgreSQL": 3,
+    "React": 5,
+    "PostgreSQL": 4,
     "Docker": 2,
     "Next.js": 2,
+    "Supabase": 2,
+    "Flutter": 1,
     "Razorpay": 1,
-    "Spring Boot": 1,
-    "Supabase": 1
+    "Spring Boot": 1
   }
 }

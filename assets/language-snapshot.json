@@ -1,6 +1,6 @@
 {
   "username": "ankitraj6767",
-  "generated_at_utc": "2026-12-20 01:20:10",
+  "generated_at_utc": "2026-12-20 11:20:38",
   "source": {
     "languages": "GitHub REST languages endpoint",
     "stack_signals": "Detected from package.json, pubspec.yaml, pom.xml, Gradle, Docker, and Supabase files"
@@ -130,39 +130,246 @@
         "React",
         "Supabase"
       ]
+    },
+    {
+      "name": "ankitraj6767/novamart",
+      "private": false,
+      "pushed_at": "2026-08-27T05:36:25Z",
+      "bytes": 2160020,
+      "languages": {
+        "TypeScript": 1358863,
+        "PLpgSQL": 693871,
+        "Dart": 56734,
+        "JavaScript": 46283,
+        "Shell": 2795,
+        "CSS": 951,
+        "Kotlin": 523
+      },
+      "stack_signals": [
+        "Flutter",
+        "Next.js",
+        "PostgreSQL",
+        "React",
+        "Supabase"
+      ]
+    },
+    {
+      "name": "ankitraj6767/non-veg-junction",
+      "private": false,
+      "pushed_at": "2026-09-04T17:37:08Z",
+      "bytes": 2562807,
+      "languages": {
+        "Dart": 1564449,
+        "PLpgSQL": 886666,
+        "TypeScript": 81172,
+        "Shell": 20885,
+        "Ruby": 2782,
+        "Kotlin": 2563,
+        "HTML": 2414,
+        "Swift": 1800,
+        "Objective-C": 76
+      },
+      "stack_signals": [
+        "Flutter",
+        "PostgreSQL",
+        "Razorpay",
+        "React",
+        "Supabase"
+      ]
+    },
+    {
+      "name": "ankitraj6767/ShopHub",
+      "private": false,
+      "pushed_at": "2026-11-11T10:03:47Z",
+      "bytes": 1921905,
+      "languages": {
+        "JavaScript": 1915427,
+        "CSS": 6090,
+        "HTML": 388
+      },
+      "stack_signals": [
+        "MongoDB",
+        "Node.js / Express",
+        "React"
+      ]
+    },
+    {
+      "name": "ankitraj6767/Ankit-PortFolio",
+      "private": false,
+      "pushed_at": "2026-05-06T11:38:48Z",
+      "bytes": 132505,
+      "languages": {
+        "JavaScript": 101655,
+        "CSS": 22737,
+        "HTML": 8113
+      },
+      "stack_signals": [
+        "React",
+        "Tailwind CSS"
+      ]
+    },
+    {
+      "name": "ankitraj6767/partofspeech",
+      "private": false,
+      "pushed_at": "2026-04-25T00:33:01Z",
+      "bytes": 412964,
+      "languages": {
+        "HTML": 378220,
+        "CSS": 17862,
+        "Shell": 8883,
+        "JavaScript": 7999
+      },
+      "stack_signals": []
+    },
+    {
+      "name": "ankitraj6767/weatherApplication",
+      "private": false,
+      "pushed_at": "2026-01-25T18:07:41Z",
+      "bytes": 167865,
+      "languages": {
+        "TypeScript": 163589,
+        "CSS": 3717,
+        "JavaScript": 559
+      },
+      "stack_signals": [
+        "Next.js",
+        "React",
+        "Tailwind CSS"
+      ]
+    },
+    {
+      "name": "ankitraj6767/translator",
+      "private": false,
+      "pushed_at": "2026-01-24T18:20:42Z",
+      "bytes": 609961,
+      "languages": {
+        "TypeScript": 596209,
+        "CSS": 9200,
+        "JavaScript": 4552
+      },
+      "stack_signals": [
+        "Next.js",
+        "React",
+        "Tailwind CSS"
+      ]
+    },
+    {
+      "name": "ankitraj6767/restaurant",
+      "private": false,
+      "pushed_at": "2026-01-03T21:44:17Z",
+      "bytes": 841857,
+      "languages": {
+        "TypeScript": 665221,
+        "JavaScript": 169566,
+        "CSS": 4506,
+        "Shell": 2564
+      },
+      "stack_signals": [
+        "MongoDB",
+        "Next.js",
+        "Node.js / Express",
+        "React"
+      ]
+    },
+    {
+      "name": "ankitraj6767/saiEnterprise",
+      "private": false,
+      "pushed_at": "2024-06-01T13:00:42Z",
+      "bytes": 246305,
+      "languages": {
+        "JavaScript": 217896,
+        "CSS": 16451,
+        "SCSS": 10167,
+        "HTML": 1764,
+        "Procfile": 27
+      },
+      "stack_signals": [
+        "MongoDB",
+        "Node.js / Express",
+        "React"
+      ]
+    },
+    {
+      "name": "ankitraj6767/Sai-enterprise",
+      "private": false,
+      "pushed_at": "2023-07-16T16:28:20Z",
+      "bytes": 246459,
+      "languages": {
+        "JavaScript": 218050,
+        "CSS": 16451,
+        "SCSS": 10167,
+        "HTML": 1764,
+        "Procfile": 27
+      },
+      "stack_signals": [
+        "MongoDB",
+        "Node.js / Express",
+        "React"
+      ]
+    },
+    {
+      "name": "ankitraj6767/covid19_tracker",
+      "private": false,
+      "pushed_at": "2022-09-15T07:45:26Z",
+      "bytes": 19829,
+      "languages": {
+        "JavaScript": 15669,
+        "CSS": 2439,
+        "HTML": 1721
+      },
+      "stack_signals": [
+        "React"
+      ]
+    },
+    {
+      "name": "ankitraj6767/snakegame",
+      "private": false,
+      "pushed_at": "2022-08-09T03:54:04Z",
+      "bytes": 7801,
+      "languages": {
+        "JavaScript": 4143,
+        "HTML": 2316,
+        "CSS": 1342
+      },
+      "stack_signals": []
     }
   ],
-  "total_language_bytes": 47604800,
+  "total_language_bytes": 56935078,
   "languages": {
-    "TypeScript": 15949658,
+    "TypeScript": 18814712,
+    "Dart": 13703656,
     "Java": 13351622,
-    "Dart": 12082473,
-    "PLpgSQL": 2480356,
-    "JavaScript": 1448120,
-    "Shell": 1187124,
+    "JavaScript": 4149919,
+    "PLpgSQL": 4060893,
+    "Shell": 1222251,
+    "HTML": 528976,
     "Python": 515567,
     "HCL": 267322,
-    "HTML": 132276,
-    "CSS": 98036,
+    "CSS": 199782,
     "C++": 29688,
     "CMake": 20658,
+    "SCSS": 20334,
     "PowerShell": 16560,
-    "Swift": 11267,
-    "Ruby": 5478,
+    "Swift": 13067,
+    "Ruby": 8260,
+    "Kotlin": 6069,
     "Dockerfile": 3846,
-    "Kotlin": 2983,
     "C": 1488,
-    "Objective-C": 152,
-    "Batchfile": 126
+    "Objective-C": 228,
+    "Batchfile": 126,
+    "Procfile": 54
   },
   "stack_signals": {
-    "React": 5,
-    "PostgreSQL": 4,
+    "React": 15,
+    "Next.js": 6,
+    "PostgreSQL": 6,
+    "MongoDB": 4,
+    "Node.js / Express": 4,
+    "Supabase": 4,
+    "Flutter": 3,
+    "Tailwind CSS": 3,
     "Docker": 2,
-    "Next.js": 2,
-    "Supabase": 2,
-    "Flutter": 1,
-    "Razorpay": 1,
+    "Razorpay": 2,
     "Spring Boot": 1
   }
 }

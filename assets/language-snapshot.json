@@ -1,58 +1,25 @@
 {
-  "username": "ankitraj6767",
-  "generated_at_utc": "2026-12-23 11:21:15",
-  "source": {
-    "languages": "GitHub REST languages endpoint",
-    "stack_signals": "Detected from package.json, pubspec.yaml, pom.xml, Gradle, Docker, and Supabase files"
-  },
-  "includes_private_token": false,
-  "note": "Dart/Flutter private repos require PROFILE_STATS_TOKEN. Spring Boot is a framework signal, not a language byte category.",
-  "counted_repositories": [
-    {
-      "name": "ankitraj6767/ankitraj_portfolio",
-      "private": false,
-      "pushed_at": "2026-12-05T23:18:08Z",
-      "bytes": 119782,
+  "projects": {
+    "Eduverse": {
+      "push": "2026-12-23T17:43:58Z",
       "languages": {
-        "TypeScript": 108684,
-        "CSS": 10747,
-        "JavaScript": 351
-      },
-      "stack_signals": [
-        "Next.js",
-        "React"
-      ]
-    },
-    {
-      "name": "ankitraj6767/Eduverse",
-      "private": false,
-      "pushed_at": "2026-12-23T11:18:56Z",
-      "bytes": 26429453,
-      "languages": {
-        "TypeScript": 10236831,
-        "Dart": 7418102,
-        "Java": 5665902,
-        "JavaScript": 1288933,
-        "PLpgSQL": 780487,
-        "Python": 730178,
-        "Shell": 253763,
+        "TypeScript": 10772168,
+        "Dart": 8409781,
+        "Java": 6624466,
+        "JavaScript": 1299231,
+        "PLpgSQL": 788655,
+        "Python": 781638,
+        "Shell": 271928,
         "CSS": 43954,
         "Swift": 5064,
         "Dockerfile": 3846,
         "Kotlin": 2355,
         "Objective-C": 38
       },
-      "stack_signals": [
-        "Docker",
-        "PostgreSQL",
-        "React"
-      ]
+      "settled": true
     },
-    {
-      "name": "ankitraj6767/nexora",
-      "private": false,
-      "pushed_at": "2026-12-17T16:33:18Z",
-      "bytes": 19224362,
+    "nexora": {
+      "push": "2026-12-17T16:33:18Z",
       "languages": {
         "Java": 9737088,
         "TypeScript": 4869796,
@@ -69,44 +36,10 @@
         "Kotlin": 126,
         "Objective-C": 38
       },
-      "stack_signals": [
-        "Docker",
-        "Next.js",
-        "PostgreSQL",
-        "React",
-        "Spring Boot"
-      ]
+      "settled": true
     },
-    {
-      "name": "ankitraj6767/bitesbox",
-      "private": false,
-      "pushed_at": "2026-10-25T04:52:48Z",
-      "bytes": 5058650,
-      "languages": {
-        "TypeScript": 2107436,
-        "Dart": 1444292,
-        "PLpgSQL": 1383746,
-        "JavaScript": 48753,
-        "CSS": 30371,
-        "Python": 24596,
-        "Shell": 16090,
-        "Swift": 1803,
-        "Ruby": 1401,
-        "Kotlin": 124,
-        "Objective-C": 38
-      },
-      "stack_signals": [
-        "PostgreSQL",
-        "Razorpay",
-        "React",
-        "Supabase"
-      ]
-    },
-    {
-      "name": "ankitraj6767/ledgerpro",
-      "private": false,
-      "pushed_at": "2026-12-16T14:52:09Z",
-      "bytes": 1838000,
+    "ledgerpro": {
+      "push": "2026-12-16T14:52:09Z",
       "languages": {
         "Dart": 1390305,
         "PLpgSQL": 203031,
@@ -124,45 +57,119 @@
         "Batchfile": 126,
         "Objective-C": 38
       },
-      "stack_signals": [
-        "Flutter",
-        "PostgreSQL",
-        "React",
-        "Supabase"
-      ]
+      "settled": true
+    },
+    "ankitraj_portfolio": {
+      "push": "2026-12-05T23:18:08Z",
+      "languages": {
+        "TypeScript": 108684,
+        "CSS": 10747,
+        "JavaScript": 351
+      },
+      "settled": true
+    },
+    "ShopHub": {
+      "push": "2026-11-11T10:03:47Z",
+      "languages": {
+        "JavaScript": 1915427,
+        "CSS": 6090,
+        "HTML": 388
+      },
+      "settled": true
+    },
+    "bitesbox": {
+      "push": "2026-10-25T04:52:48Z",
+      "languages": {
+        "TypeScript": 2107436,
+        "Dart": 1444292,
+        "PLpgSQL": 1383746,
+        "JavaScript": 48753,
+        "CSS": 30371,
+        "Python": 24596,
+        "Shell": 16090,
+        "Swift": 1803,
+        "Ruby": 1401,
+        "Kotlin": 124,
+        "Objective-C": 38
+      },
+      "settled": true
+    },
+    "non-veg-junction": {
+      "push": "2026-09-04T17:37:08Z",
+      "languages": {
+        "Dart": 1564449,
+        "PLpgSQL": 886666,
+        "TypeScript": 81172,
+        "Shell": 20885,
+        "Ruby": 2782,
+        "Kotlin": 2563,
+        "HTML": 2414,
+        "Swift": 1800,
+        "Objective-C": 76
+      },
+      "settled": true
+    },
+    "novamart": {
+      "push": "2026-08-27T05:36:25Z",
+      "languages": {
+        "TypeScript": 1358863,
+        "PLpgSQL": 693871,
+        "Dart": 56734,
+        "JavaScript": 46283,
+        "Shell": 2795,
+        "CSS": 951,
+        "Kotlin": 523
+      },
+      "settled": true
+    },
+    "partofspeech": {
+      "push": "2026-04-25T00:33:01Z",
+      "languages": {
+        "HTML": 378220,
+        "CSS": 17862,
+        "Shell": 8883,
+        "JavaScript": 7999
+      },
+      "settled": true
+    },
+    "weatherApplication": {
+      "push": "2026-01-25T18:07:41Z",
+      "languages": {
+        "TypeScript": 163589,
+        "CSS": 3717,
+        "JavaScript": 559
+      },
+      "settled": true
+    },
+    "translator": {
+      "push": "2026-01-24T18:20:42Z",
+      "languages": {
+        "TypeScript": 596209,
+        "CSS": 9200,
+        "JavaScript": 4552
+      },
+      "settled": true
+    },
+    "restaurant": {
+      "push": "2026-01-03T21:44:17Z",
+      "languages": {
+        "TypeScript": 665221,
+        "JavaScript": 169566,
+        "CSS": 4506,
+        "Shell": 2564
+      },
+      "settled": true
+    },
+    "Sai-enterprise": {
+      "push": "2023-07-16T16:28:20Z",
+      "languages": {
+        "JavaScript": 218050,
+        "CSS": 16451,
+        "SCSS": 10167,
+        "HTML": 1764,
+        "Procfile": 27
+      },
+      "settled": true
     }
-  ],
-  "total_language_bytes": 52670247,
-  "languages": {
-    "TypeScript": 17338519,
-    "Java": 15402990,
-    "Dart": 13231489,
-    "PLpgSQL": 2515454,
-    "JavaScript": 1464185,
-    "Shell": 1263603,
-    "Python": 863918,
-    "HCL": 267322,
-    "HTML": 132276,
-    "CSS": 98245,
-    "C++": 29688,
-    "CMake": 20658,
-    "PowerShell": 16560,
-    "Swift": 11267,
-    "Ruby": 5478,
-    "Dockerfile": 3846,
-    "Kotlin": 2983,
-    "C": 1488,
-    "Objective-C": 152,
-    "Batchfile": 126
-  },
-  "stack_signals": {
-    "React": 5,
-    "PostgreSQL": 4,
-    "Docker": 2,
-    "Next.js": 2,
-    "Supabase": 2,
-    "Flutter": 1,
-    "Razorpay": 1,
-    "Spring Boot": 1
   }
 }

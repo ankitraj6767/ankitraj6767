@@ -1,17 +1,31 @@
 ![Ankit Raj — Software Engineer at Blue Yonder, focused on backend systems](./assets/ankit-raj.svg)
 
-**[Experience](#experience)** &nbsp; · &nbsp; **[Projects](#selected-projects)** &nbsp; · &nbsp; **[Tech stack](#tech-stack)** &nbsp; · &nbsp; **[Algorithms](#algorithms)** &nbsp; · &nbsp; [LinkedIn](https://www.linkedin.com/in/ankit-raj-427510216/) &nbsp; · &nbsp; [Portfolio source](https://github.com/ankitraj6767/ankitraj_portfolio)
+**[Experience](#experience)** &nbsp; · &nbsp; **[Projects](#project-directory)** &nbsp; · &nbsp; **[Tech stack](#tech-stack)** &nbsp; · &nbsp; **[Algorithms](#algorithms)** &nbsp; · &nbsp; [LinkedIn](https://www.linkedin.com/in/ankit-raj-427510216/) &nbsp; · &nbsp; [Portfolio source](https://github.com/ankitraj6767/ankitraj_portfolio)
 
 I build **Java 21 and Spring Boot** services for enterprise analytics at **Blue Yonder**. Outside work, I build web and mobile products with PostgreSQL, React and Flutter.
 
-The problems I enjoy most hide behind ordinary actions. An analyst reopens a report. A customer taps **Pay** twice. A shop owner records an expense while offline. In each case, the backend has to remember exactly what happened and decide what can safely happen next.
+An analyst reopens a report. A customer taps **Pay** twice. A shop owner records an expense while offline. In each case, the backend has to remember exactly what happened and decide what can safely happen next.
 
-| If you’re interested in… | Start here |
-| :--- | :--- |
-| Java services and tenant isolation | [Eduverse](#eduverse) · Two schools, one database connection |
-| Distributed systems | [NovaMart](#novamart) · What happens after an order commits |
-| Payments and inventory | [Bites Box](#bites-box) · [NonVeg Junction](#nonveg-junction) · [ShopHub](#shophub) |
-| Mobile data and API design | [LedgerPro](#ledgerpro) · [Nexora](#nexora) |
+## Project activity
+
+[![Latest pushes and code distribution across selected public projects](./assets/language-snapshot.svg)](./assets/language-snapshot.json)
+
+<sub>Hourly refresh · Push dates in UTC · Percentages represent bytes of code across the projects below. [Refresh history](https://github.com/ankitraj6767/ankitraj6767/actions/workflows/update-language-snapshot.yml) · [How it works](./scripts/generate_language_snapshot.py)</sub>
+
+## Project directory
+
+**Backend systems**  
+[Eduverse](#eduverse) · School isolation &nbsp; / &nbsp; [NovaMart](#novamart) · Reliable events &nbsp; / &nbsp; [LedgerPro](#ledgerpro) · Offline writes
+
+**Commerce and operations**  
+[Bites Box](#bites-box) · Payment retries &nbsp; / &nbsp; [NonVeg Junction](#nonveg-junction) · Stock reservations &nbsp; / &nbsp; [ShopHub](#shophub) · Checkout  
+[Savoria](#savoria) · Table bookings &nbsp; / &nbsp; [Sai Enterprises](#sai-enterprises) · Order management
+
+**Web and mobile experiences**  
+[Nexora](#nexora) · Feed pagination &nbsp; / &nbsp; [Real-time Translator](#real-time-translator) · Streaming text &nbsp; / &nbsp; [ForecastX](#forecastx) · Weather data
+
+**Developer tools and learning**  
+[Engineering portfolio](#engineering-portfolio) · Systems simulations &nbsp; / &nbsp; [Parts of Speech](#parts-of-speech) · Interactive lessons
 
 ## Experience
 
@@ -33,27 +47,36 @@ My work spans the services that query, save and export those views.
 
 I started on the backend integration team, contributing to Java and Spring services and maintaining JSON and YAML configurations for logical models. That work taught me to trace a change from a metadata definition through the API to the view an analyst sees.
 
-## Selected projects
+## Project walkthroughs
 
 ### Eduverse
 
 **School management** &nbsp; / &nbsp; Java 21 · Spring Boot · PostgreSQL · Keycloak
 
+**Can one school inherit another school’s database session?** Eduverse supports school-specific roles, guardian relationships, attendance and admissions. A public school lookup can return branding, while staff operations need the correct school context and permissions.
+
 [Repository](https://github.com/ankitraj6767/Eduverse) · [OpenAPI contract](https://github.com/ankitraj6767/Eduverse/blob/main/contracts/openapi/school-directory.yaml) · [Connection reuse test](https://github.com/ankitraj6767/Eduverse/blob/main/apps/api/src/test/java/com/eduverse/TenantConnectionReuseTest.java)
 
-**Can one school inherit another school’s database session?** Eduverse supports school-specific roles, guardian relationships, attendance and admissions. A public school lookup can return branding, while staff operations need the correct school context and permissions.
+<details>
+<summary><strong>How I tested database connection reuse</strong></summary>
 
 A connection pool makes this subtle. The request ends, but the PostgreSQL connection stays alive. A test that happens to get a fresh connection every time can miss a cleanup bug.
 
 I constrained the HikariCP pool to **one connection** and checked the PostgreSQL backend ID across requests. The test checks that school context clears after success, rollback and permission revocation. It uses simulated identity claims so it can focus on database isolation. The project is still in development.
 
+</details>
+
+
 ### NovaMart
 
 **Multi-vendor marketplace** &nbsp; / &nbsp; PostgreSQL · Event-driven architecture
 
+**What if checkout succeeds just before the notification service goes down?** The buyer has an order, but the seller may never hear about it. NovaMart’s design puts the order, stock update and record of the event in one database transaction.
+
 [Repository](https://github.com/ankitraj6767/novamart) · [Transactional outbox design](https://github.com/ankitraj6767/novamart/blob/main/docs/adr/0005-transactional-outbox.md) · [Inventory locking design](https://github.com/ankitraj6767/novamart/blob/main/docs/adr/0006-inventory-pessimistic-locking.md)
 
-**What if checkout succeeds just before the notification service goes down?** The buyer has an order, but the seller may never hear about it. NovaMart’s design puts the order, stock update and record of the event in one database transaction.
+<details>
+<summary><strong>Follow checkout through the transactional outbox</strong></summary>
 
 ```mermaid
 flowchart TD
@@ -70,13 +93,19 @@ flowchart TD
 
 The worker can retry publication independently of checkout. There’s still a failure window if it publishes successfully and stops before recording success. That’s why consumers need to recognise duplicate events.
 
+</details>
+
+
 ### Bites Box
 
 **Restaurant ordering and delivery** &nbsp; / &nbsp; Flutter · Next.js · Supabase · Razorpay
 
+A customer, a kitchen worker and a delivery partner see different parts of the same order. PostgreSQL calculates prices, discounts, taxes and delivery fees, and checks which actions each role can take.
+
 [Repository](https://github.com/ankitraj6767/bitesbox) · [Architecture](https://github.com/ankitraj6767/bitesbox/blob/main/docs/architecture.md) · [Payment replay tests](https://github.com/ankitraj6767/bitesbox/blob/main/supabase/tests/050_payments_and_idempotency.test.sql)
 
-A customer, a kitchen worker and a delivery partner see different parts of the same order. PostgreSQL calculates prices, discounts, taxes and delivery fees, and checks which actions each role can take.
+<details>
+<summary><strong>Compare the two retry paths</strong></summary>
 
 Two retries can arrive from completely different places.
 
@@ -87,13 +116,19 @@ Two retries can arrive from completely different places.
 
 Keeping these cases separate lets the system distinguish a repeated customer request from a repeated payment notification.
 
+</details>
+
+
 ### NonVeg Junction
 
 **Local delivery marketplace** &nbsp; / &nbsp; Flutter · PostgreSQL · Supabase
 
+A shop has three units left. Two are already reserved. What should the next customer see?
+
 [Repository](https://github.com/ankitraj6767/non-veg-junction) · [Reservation lifecycle](https://github.com/ankitraj6767/non-veg-junction/blob/main/docs/INVENTORY_LOCKING.md) · [Inventory tests](https://github.com/ankitraj6767/non-veg-junction/blob/main/supabase/tests/02_inventory_locking_test.sql)
 
-A shop has three units left. Two are already reserved. What should the next customer see?
+<details>
+<summary><strong>Trace six inventory changes</strong></summary>
 
 | Action | On hand | Reserved | Available |
 | :--- | ---: | ---: | ---: |
@@ -106,23 +141,35 @@ A shop has three units left. Two are already reserved. What should the next cust
 
 The key calculation is **available = on hand − reserved**. The reservation function locks the inventory row with `SELECT … FOR UPDATE`, checks availability and updates the reserved quantity in the same transaction. Payment consumes a reservation. Cancellation or expiry releases it.
 
+</details>
+
+
 ### ShopHub
 
 **E-commerce storefront** &nbsp; / &nbsp; React · Redux · Express · MongoDB
 
-[Repository](https://github.com/ankitraj6767/ShopHub) · [Flash sale controller](https://github.com/ankitraj6767/ShopHub/blob/main/backend/controllers/flashSaleController.js) · [Payment controller](https://github.com/ankitraj6767/ShopHub/blob/main/backend/controllers/paymentController.js)
-
 ShopHub brings product comparison, time-limited offers, cart management and checkout into one storefront. The two controllers above are a useful way to follow a purchase through the backend.
 
+[Repository](https://github.com/ankitraj6767/ShopHub) · [Flash sale controller](https://github.com/ankitraj6767/ShopHub/blob/main/backend/controllers/flashSaleController.js) · [Payment controller](https://github.com/ankitraj6767/ShopHub/blob/main/backend/controllers/paymentController.js)
+
+<details>
+<summary><strong>Follow a purchase through both controllers</strong></summary>
+
 The flash sale controller handles live offers and purchase requests. The payment controller takes different paths for Stripe payment intents and Razorpay orders, then handles confirmations, provider webhooks and refunds. The interesting part is how both providers map back to the store’s own order record.
+
+</details>
+
 
 ### LedgerPro
 
 **Offline ledger** &nbsp; / &nbsp; Flutter · Riverpod · Drift · Supabase
 
+A locally saved entry and a remotely confirmed write are two different states. LedgerPro keeps pending changes in Drift so the sync service can track each write separately.
+
 [Repository](https://github.com/ankitraj6767/ledgerpro) · [Sync service](https://github.com/ankitraj6767/ledgerpro/blob/main/lib/core/sync/offline_sync_service.dart) · [Retry tests](https://github.com/ankitraj6767/ledgerpro/blob/main/test/core/sync/offline_sync_service_test.dart) · [Sync limitations](https://github.com/ankitraj6767/ledgerpro/blob/main/docs/sync_architecture.md)
 
-A locally saved entry and a remotely confirmed write are two different states. LedgerPro keeps pending changes in Drift so the sync service can track each write separately.
+<details>
+<summary><strong>Inspect the sync queue and retry rules</strong></summary>
 
 1. Select pending changes and failed changes whose retry delay has elapsed.
 2. Mark each write `inFlight` before calling the remote API.
@@ -131,15 +178,119 @@ A locally saved entry and a remotely confirmed write are two different states. L
 
 The tests use an in-memory database and a fake remote writer. That makes it possible to reproduce a failed write and check the retry timing without depending on a real network outage.
 
+</details>
+
+
 ### Nexora
 
 **Social platform** &nbsp; / &nbsp; API design · Mobile and web clients
 
-[Repository](https://github.com/ankitraj6767/nexora) · [API specification](https://github.com/ankitraj6767/nexora/blob/main/docs/api/API_SPEC.md) · [Development status](https://github.com/ankitraj6767/nexora/blob/main/TODO.md)
-
 **What should a mobile client know about pagination?** In Nexora’s API contract, the client receives a list of items and an opaque `nextCursor`. It passes that value back to continue browsing without having to reconstruct the server’s sort order.
 
+[Repository](https://github.com/ankitraj6767/nexora) · [API specification](https://github.com/ankitraj6767/nexora/blob/main/docs/api/API_SPEC.md) · [Development status](https://github.com/ankitraj6767/nexora/blob/main/TODO.md)
+
+<details>
+<summary><strong>How the API handles a reused cursor</strong></summary>
+
 The contract binds the cursor to the user and endpoint that issued it. A different user presenting that cursor receives `400 INVALID_CURSOR`. This gives mobile and web clients a precise error they can handle when an account changes.
+
+</details>
+
+
+### Savoria
+
+**Restaurant reservations** &nbsp; / &nbsp; Next.js · Express · MongoDB
+
+A dinner booking can mean “any table for four” or “that table by the window.” Savoria handles those as separate requests. When a guest chooses a table, the controller checks that table for a conflicting booking. For an open request, it compares reservations with the number of suitable tables.
+
+[Repository](https://github.com/ankitraj6767/restaurant) · [Reservation controller](https://github.com/ankitraj6767/restaurant/blob/main/backend/controllers/reservationController.js)
+
+<details>
+<summary><strong>What changes between browsing and booking</strong></summary>
+
+The same controller supplies time slots to the booking screen. The useful distinction here is between showing possible times and checking availability again when the guest confirms.
+
+</details>
+
+
+### Real-time Translator
+
+**Language tools** &nbsp; / &nbsp; Next.js · TypeScript · Server-sent events
+
+The translator supports language detection, terminology preferences and local translation history. I separated the translation request from how the result appears on screen.
+
+[Repository](https://github.com/ankitraj6767/translator) · [Translation route](https://github.com/ankitraj6767/translator/blob/main/src/app/api/translate/route.ts) · [Streaming route](https://github.com/ankitraj6767/translator/blob/main/src/app/api/translate-stream/route.ts)
+
+<details>
+<summary><strong>How the text reaches the browser</strong></summary>
+
+The streaming route gets the completed translation, divides it into words and sends those segments as server-sent events. That gives the reader progressive text on screen. The wait for the translation provider still happens before the first word appears.
+
+</details>
+
+
+### ForecastX
+
+**Weather and air quality** &nbsp; / &nbsp; Next.js · TypeScript
+
+A city name is useful to a person, but coordinates are a better way to keep several data requests pointed at the same place. ForecastX uses latitude and longitude to request current conditions, forecasts and air quality.
+
+[Repository](https://github.com/ankitraj6767/weatherApplication) · [Weather API client](https://github.com/ankitraj6767/weatherApplication/blob/main/src/lib/weather-api.ts)
+
+<details>
+<summary><strong>How location affects display times</strong></summary>
+
+The client also handles reverse geocoding, wind directions and time conversion. When someone in Hyderabad looks up another city, the location’s timezone offset determines how local times appear.
+
+</details>
+
+
+### Engineering portfolio
+
+**Interactive systems lab** &nbsp; / &nbsp; Next.js · TypeScript
+
+The portfolio includes two small simulations that make backend behaviour visible one operation at a time.
+
+[Repository](https://github.com/ankitraj6767/ankitraj_portfolio) · [Simulation models](https://github.com/ankitraj6767/ankitraj_portfolio/blob/main/src/app/lab/models.ts) · [Browser tests](https://github.com/ankitraj6767/ankitraj_portfolio/blob/main/tests/site.spec.ts)
+
+<details>
+<summary><strong>Try two example inputs</strong></summary>
+
+- **LRU cache.** With capacity two, read A, B, A, then C. The second read of A makes it the most recently used key, so C evicts B. The model records each hit, miss and eviction.
+- **Token bucket.** Requests spend tokens. Once the bucket empties, the next request is blocked. Advancing the clock replenishes tokens up to the configured capacity.
+
+</details>
+
+
+### Sai Enterprises
+
+**Online retail** &nbsp; / &nbsp; React · Express · MongoDB
+
+An earlier e-commerce project that brought together catalogue management, checkout and order tracking. The order controller separates a customer’s order history from administrative operations across orders. It also shows where stock changes enter the order workflow.
+
+
+[Repository](https://github.com/ankitraj6767/Sai-enterprise) · [Order controller](https://github.com/ankitraj6767/Sai-enterprise/blob/master/backend/controllers/orderControllers.js)
+
+
+### Parts of Speech
+
+**Interactive learning** &nbsp; / &nbsp; HTML · CSS · JavaScript
+
+I split a grammar course into individual lesson pages and gave them a shared quiz script. Each module supplies its own content, while the same JavaScript handles the interaction. That keeps a new lesson small and makes a change to quiz behaviour available across the course.
+
+
+[Repository](https://github.com/ankitraj6767/partofspeech) · [Quiz logic](https://github.com/ankitraj6767/partofspeech/blob/main/js/quiz.js)
+
+
+<details>
+<summary><strong>Earlier projects and engineering notes</strong></summary>
+
+- [CI/CD learning notes](https://github.com/ankitraj6767/CI-CD-learning) · Build, test and deployment workflows.
+- [COVID-19 tracker](https://github.com/ankitraj6767/covid19_tracker) · An earlier React data visualisation project.
+- [Snake](https://github.com/ankitraj6767/snakegame) · Browser game in JavaScript.
+- [Earlier portfolio](https://github.com/ankitraj6767/Ankit-PortFolio) · React and Vite.
+
+</details>
 
 ## Tech stack
 
@@ -150,17 +301,6 @@ The contract binds the cursor to the user and endpoint that issued it. A differe
 | Web and mobile | TypeScript, React, Next.js, Redux, Flutter, Dart, Riverpod, Drift |
 | Testing | JUnit 5, Mockito, WireMock, Postman, Playwright, pgTAP |
 | Build and delivery | Azure, Docker, GitHub Actions, Gradle, Maven, Git |
-
-<details>
-<summary><strong>Explore the language breakdown across my repositories</strong></summary>
-
-GitHub measures the size of files by language. The chart reflects repository contents, so a large mobile app can outweigh several smaller services.
-
-![Language distribution and frameworks detected in my repositories](./assets/language-snapshot.svg)
-
-[Snapshot data](./assets/language-snapshot.json) · [Generator](./scripts/generate_language_snapshot.py)
-
-</details>
 
 ## Algorithms
 

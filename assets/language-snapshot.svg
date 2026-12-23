@@ -1,47 +1,37 @@
-<svg width="980" height="560" viewBox="0 0 980 560" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
-  <title id="title">Technology Intelligence Snapshot</title>
-  <desc id="desc">Language bytes and framework signals generated from GitHub repositories for ankitraj6767.</desc>
-  <defs>
-    <linearGradient id="paper" x1="0" y1="0" x2="980" y2="560" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#FFF7ED"/>
-      <stop offset="0.46" stop-color="#FEF3C7"/>
-      <stop offset="1" stop-color="#ECFDF5"/>
-    </linearGradient>
-    <linearGradient id="header" x1="46" y1="36" x2="934" y2="108" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#431407"/>
-      <stop offset="0.48" stop-color="#92400E"/>
-      <stop offset="1" stop-color="#065F46"/>
-    </linearGradient>
-    <filter id="softShadow" x="-10%" y="-10%" width="120%" height="120%">
-      <feDropShadow dx="0" dy="14" stdDeviation="18" flood-color="#78350F" flood-opacity="0.18"/>
-    </filter>
-    <clipPath id="barClip"><rect x="46" y="145" width="888" height="20" rx="10"/></clipPath>
-  </defs>
-
-  <rect width="980" height="560" rx="30" fill="url(#paper)"/>
-  <rect x="1" y="1" width="978" height="558" rx="29" stroke="#D6A94F" stroke-width="1.5"/>
-
-  <rect x="46" y="34" width="888" height="76" rx="24" fill="url(#header)" filter="url(#softShadow)"/>
-  <text x="72" y="67" fill="#FFF7ED" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="25" font-weight="950">Technology Intelligence Snapshot</text>
-  <text x="72" y="93" fill="#FED7AA" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="13">Languages = GitHub byte totals • Stack signals = dependency/file detection • public repos only</text>
-  <text x="704" y="79" fill="#FEF3C7" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="13" font-weight="800">5 repos scanned</text>
-
-  <text x="46" y="132" fill="#431407" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="17" font-weight="950">Language Byte Mix</text>
-  <g clip-path="url(#barClip)">
-    <rect x="46" y="145" width="888" height="20" fill="#E7E5E4"/>
-    <rect x="46.00" y="145" width="292.32" height="20" fill="#2563EB"/> <rect x="338.32" y="145" width="259.69" height="20" fill="#B45309"/> <rect x="598.01" y="145" width="223.08" height="20" fill="#0891B2"/> <rect x="821.09" y="145" width="42.41" height="20" fill="#0F766E"/> <rect x="863.50" y="145" width="24.69" height="20" fill="#F59E0B"/> <rect x="888.18" y="145" width="21.30" height="20" fill="#16A34A"/> <rect x="909.49" y="145" width="14.57" height="20" fill="#2563EB"/> <rect x="924.05" y="145" width="4.51" height="20" fill="#F97316"/>
-  </g>
-  <rect x="46" y="145" width="888" height="20" rx="10" stroke="#A16207" opacity="0.55"/>
-
-  <circle cx="60" cy="205" r="6" fill="#2563EB"/><text x="76" y="210" fill="#292524" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="15" font-weight="800">TypeScript</text><text x="245" y="210" fill="#78716C" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="13">32.92% • 16.5 MB</text><circle cx="490" cy="205" r="6" fill="#B45309"/><text x="506" y="210" fill="#292524" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="15" font-weight="800">Java</text><text x="675" y="210" fill="#78716C" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="13">29.24% • 14.7 MB</text><circle cx="60" cy="247" r="6" fill="#0891B2"/><text x="76" y="252" fill="#292524" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="15" font-weight="800">Dart</text><text x="245" y="252" fill="#78716C" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="13">25.12% • 12.6 MB</text><circle cx="490" cy="247" r="6" fill="#0F766E"/><text x="506" y="252" fill="#292524" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="15" font-weight="800">PLpgSQL</text><text x="675" y="252" fill="#78716C" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="13">4.78% • 2.4 MB</text><circle cx="60" cy="289" r="6" fill="#F59E0B"/><text x="76" y="294" fill="#292524" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="15" font-weight="800">JavaScript</text><text x="245" y="294" fill="#78716C" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="13">2.78% • 1.4 MB</text><circle cx="490" cy="289" r="6" fill="#16A34A"/><text x="506" y="294" fill="#292524" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="15" font-weight="800">Shell</text><text x="675" y="294" fill="#78716C" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="13">2.40% • 1.2 MB</text><circle cx="60" cy="331" r="6" fill="#2563EB"/><text x="76" y="336" fill="#292524" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="15" font-weight="800">Python</text><text x="245" y="336" fill="#78716C" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="13">1.64% • 843.7 KB</text><circle cx="490" cy="331" r="6" fill="#F97316"/><text x="506" y="336" fill="#292524" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="15" font-weight="800">HCL</text><text x="675" y="336" fill="#78716C" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="13">0.51% • 261.1 KB</text>
-
-  <rect x="46" y="350" width="888" height="1" fill="#D6A94F" opacity="0.7"/>
-  <text x="46" y="377" fill="#431407" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="17" font-weight="950">Framework / Product Stack Signals</text>
-  <text x="332" y="377" fill="#78716C" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12">Spring Boot appears here because it is a framework, not a language.</text>
-
-  <text x="60" y="395" fill="#292524" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="14" font-weight="800">React</text><rect x="230" y="383" width="190" height="10" rx="5" fill="#E7E5E4"/><rect x="230" y="383" width="180.00" height="10" rx="5" fill="#2563EB"/><text x="432" y="395" fill="#78716C" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12">5 repos</text><text x="490" y="395" fill="#292524" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="14" font-weight="800">PostgreSQL</text><rect x="660" y="383" width="190" height="10" rx="5" fill="#E7E5E4"/><rect x="660" y="383" width="144.00" height="10" rx="5" fill="#1D4ED8"/><text x="862" y="395" fill="#78716C" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12">4 repos</text><text x="60" y="431" fill="#292524" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="14" font-weight="800">Docker</text><rect x="230" y="419" width="190" height="10" rx="5" fill="#E7E5E4"/><rect x="230" y="419" width="72.00" height="10" rx="5" fill="#0284C7"/><text x="432" y="431" fill="#78716C" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12">2 repos</text><text x="490" y="431" fill="#292524" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="14" font-weight="800">Next.js</text><rect x="660" y="419" width="190" height="10" rx="5" fill="#E7E5E4"/><rect x="660" y="419" width="72.00" height="10" rx="5" fill="#111827"/><text x="862" y="431" fill="#78716C" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12">2 repos</text><text x="60" y="467" fill="#292524" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="14" font-weight="800">Supabase</text><rect x="230" y="455" width="190" height="10" rx="5" fill="#E7E5E4"/><rect x="230" y="455" width="72.00" height="10" rx="5" fill="#059669"/><text x="432" y="467" fill="#78716C" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12">2 repos</text><text x="490" y="467" fill="#292524" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="14" font-weight="800">Flutter</text><rect x="660" y="455" width="190" height="10" rx="5" fill="#E7E5E4"/><rect x="660" y="455" width="36.00" height="10" rx="5" fill="#0891B2"/><text x="862" y="467" fill="#78716C" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12">1 repos</text><text x="60" y="503" fill="#292524" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="14" font-weight="800">Razorpay</text><rect x="230" y="491" width="190" height="10" rx="5" fill="#E7E5E4"/><rect x="230" y="491" width="36.00" height="10" rx="5" fill="#1E40AF"/><text x="432" y="503" fill="#78716C" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12">1 repos</text><text x="490" y="503" fill="#292524" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="14" font-weight="800">Spring Boot</text><rect x="660" y="491" width="190" height="10" rx="5" fill="#E7E5E4"/><rect x="660" y="491" width="36.00" height="10" rx="5" fill="#16A34A"/><text x="862" y="503" fill="#78716C" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12">1 repos</text>
-
-  <rect x="46" y="515" width="888" height="1" fill="#D6A94F" opacity="0.7"/>
-  <text x="56" y="540" fill="#57534E" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12">Updated 2026-12-23 11:21:15 UTC • Latest push: 2026-12-23T11:18:56Z</text>
-  <text x="662" y="540" fill="#92400E" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12" font-weight="800">Private Flutter/Spring Boot repos require PROFILE_STATS_TOKEN</text>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="308" viewBox="0 0 900 308">
+<title>Latest public pushes and share of language bytes</title>
+<rect width="900" height="308" rx="18" fill="#0c1c30"/>
+<g font-family="Arial,Helvetica,sans-serif" fill="#eef6ff">
+<text x="32" y="43" text-anchor="start" fill="#71f0d0" font-size="26">Latest pushes</text>
+<text x="868" y="43" text-anchor="end" fill="#9eb6d4" font-size="21">13 public projects</text>
+<text x="32" y="89" text-anchor="start" fill="#eef6ff" font-size="22">Eduverse</text>
+<text x="32" y="119" text-anchor="start" fill="#abc4e1" font-size="20">2026-12-23</text>
+<text x="316" y="89" text-anchor="start" fill="#eef6ff" font-size="22">Nexora</text>
+<text x="316" y="119" text-anchor="start" fill="#abc4e1" font-size="20">2026-12-17</text>
+<text x="600" y="89" text-anchor="start" fill="#eef6ff" font-size="22">LedgerPro</text>
+<text x="600" y="119" text-anchor="start" fill="#abc4e1" font-size="20">2026-12-16</text>
+<rect x="32.00" y="150" width="270.19" height="14" fill="#71f0d0"/>
+<circle cx="39" cy="209" r="7" fill="#71f0d0"/>
+<text x="58" y="216" text-anchor="start" fill="#eef6ff" font-size="21">TypeScript</text>
+<text x="271" y="216" text-anchor="end" fill="#71f0d0" font-size="21">32.3%</text>
+<rect x="302.19" y="150" width="213.16" height="14" fill="#7fb2ff"/>
+<circle cx="323" cy="209" r="7" fill="#7fb2ff"/>
+<text x="342" y="216" text-anchor="start" fill="#eef6ff" font-size="21">Java</text>
+<text x="555" y="216" text-anchor="end" fill="#7fb2ff" font-size="21">25.5%</text>
+<rect x="515.36" y="150" width="206.43" height="14" fill="#bbabff"/>
+<circle cx="607" cy="209" r="7" fill="#bbabff"/>
+<text x="626" y="216" text-anchor="start" fill="#eef6ff" font-size="21">Dart</text>
+<text x="839" y="216" text-anchor="end" fill="#bbabff" font-size="21">24.7%</text>
+<rect x="721.78" y="150" width="53.47" height="14" fill="#ffb875"/>
+<circle cx="39" cy="260" r="7" fill="#ffb875"/>
+<text x="58" y="267" text-anchor="start" fill="#eef6ff" font-size="21">PLpgSQL</text>
+<text x="271" y="267" text-anchor="end" fill="#ffb875" font-size="21">6.4%</text>
+<rect x="775.25" y="150" width="49.99" height="14" fill="#ff98b4"/>
+<circle cx="323" cy="260" r="7" fill="#ff98b4"/>
+<text x="342" y="267" text-anchor="start" fill="#eef6ff" font-size="21">JavaScript</text>
+<text x="555" y="267" text-anchor="end" fill="#ff98b4" font-size="21">6.0%</text>
+<rect x="825.24" y="150" width="42.76" height="14" fill="#8296af"/>
+<circle cx="607" cy="260" r="7" fill="#8296af"/>
+<text x="626" y="267" text-anchor="start" fill="#eef6ff" font-size="21">Other</text>
+<text x="839" y="267" text-anchor="end" fill="#8296af" font-size="21">5.1%</text>
+</g></svg>

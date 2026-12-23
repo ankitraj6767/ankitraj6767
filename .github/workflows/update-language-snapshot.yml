@@ -1,4 +1,4 @@
-name: Update Language Snapshot
+name: Refresh public project dashboard
 
 on:
   workflow_dispatch:
@@ -20,6 +20,7 @@ permissions:
 jobs:
   update-language-snapshot:
     runs-on: ubuntu-latest
+    timeout-minutes: 5
 
     steps:
       - name: Checkout profile repository
@@ -32,10 +33,7 @@ jobs:
 
       - name: Generate language snapshot
         env:
-          GITHUB_USERNAME: ankitraj6767
-          # Optional: add this repository secret to include private repos.
-          # Without it, the snapshot uses public repos only.
-          PROFILE_STATS_TOKEN: ${{ secrets.PROFILE_STATS_TOKEN }}
+          GITHUB_TOKEN: ${{ github.token }}
         run: python scripts/generate_language_snapshot.py
 
       - name: Commit generated snapshot

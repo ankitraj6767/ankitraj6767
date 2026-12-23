@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 316" width="1200" height="316" role="img" aria-labelledby="title">
+<title id="title">Ankit Raj — Software Engineer at Blue Yonder. An isometric grid of data cubes.</title>
+<defs>
+<linearGradient id="bg" x2="1" y2=".3"><stop stop-color="#081423"/><stop offset="1" stop-color="#122c47"/></linearGradient>
+<pattern id="grid" width="84" height="42" patternUnits="userSpaceOnUse" x="9" y="5"><path d="M0 0L84 42M0 42L84 0" stroke="#74baff" opacity=".15"/></pattern>
+<linearGradient id="fade"><stop offset=".4" stop-color="white" stop-opacity="0"/><stop offset=".75" stop-color="white"/></linearGradient>
+<mask id="m"><rect width="1200" height="316" fill="url(#fade)"/></mask>
+</defs>
+<rect width="1200" height="316" rx="20" fill="url(#bg)"/>
+<rect width="1200" height="316" rx="20" fill="url(#grid)" mask="url(#m)"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<path d="M66 67h40" stroke="#70f0cf" stroke-width="4"/>
+<text x="123" y="74" fill="#77efd1" font-size="20" letter-spacing="4" font-weight="bold">BACKEND SYSTEMS</text>
+<text x="60" y="185" fill="#f6faff" font-size="108" font-weight="bold" letter-spacing="-5">Ankit Raj</text>
+<text x="65" y="250" font-size="34" fill="#d2e4fa">Software Engineer at Blue Yonder</text>
+</g>
+<g stroke-linejoin="round" stroke-width="1.4">
+<g transform="translate(933 77)" stroke="#538cca"><path d="M-39 0v15l39 19.5v-15Z" fill="#183964"/><path d="M39 0v15L0 34.5v-15Z" fill="#0e2849"/><path d="M-39 0L0 -19.5 39 0 0 19.5Z" fill="#245185"/></g>
+<g transform="translate(891 98)" stroke="#538cca"><path d="M-39 0v15l39 19.5v-15Z" fill="#183964"/><path d="M39 0v15L0 34.5v-15Z" fill="#0e2849"/><path d="M-39 0L0 -19.5 39 0 0 19.5Z" fill="#245185"/></g>
+<g transform="translate(849 119)" stroke="#538cca"><path d="M-39 0v15l39 19.5v-15Z" fill="#183964"/><path d="M39 0v15L0 34.5v-15Z" fill="#0e2849"/><path d="M-39 0L0 -19.5 39 0 0 19.5Z" fill="#245185"/></g>
+<g transform="translate(807 140)" stroke="#538cca"><path d="M-39 0v15l39 19.5v-15Z" fill="#183964"/><path d="M39 0v15L0 34.5v-15Z" fill="#0e2849"/><path d="M-39 0L0 -19.5 39 0 0 19.5Z" fill="#245185"/></g>
+<g transform="translate(765 161)" stroke="#538cca"><path d="M-39 0v15l39 19.5v-15Z" fill="#183964"/><path d="M39 0v15L0 34.5v-15Z" fill="#0e2849"/><path d="M-39 0L0 -19.5 39 0 0 19.5Z" fill="#245185"/></g>
+<g transform="translate(975 98)" stroke="#538cca"><path d="M-39 0v15l39 19.5v-15Z" fill="#183964"/><path d="M39 0v15L0 34.5v-15Z" fill="#0e2849"/><path d="M-39 0L0 -19.5 39 0 0 19.5Z" fill="#245185"/></g>
+<g transform="translate(933 98)" stroke="#86b4ff"><path d="M-39 0v36l39 19.5v-36Z" fill="#2860ad"/><path d="M39 0v36L0 55.5v-36Z" fill="#173f83"/><path d="M-39 0L0 -19.5 39 0 0 19.5Z" fill="#548ef1"/></g>
+<g transform="translate(891 119)" stroke="#86b4ff"><path d="M-39 0v36l39 19.5v-36Z" fill="#2860ad"/><path d="M39 0v36L0 55.5v-36Z" fill="#173f83"/><path d="M-39 0L0 -19.5 39 0 0 19.5Z" fill="#548ef1"/></g>
+<g transform="translate(849 140)" stroke="#86b4ff"><path d="M-39 0v36l39 19.5v-36Z" fill="#2860ad"/><path d="M39 0v36L0 55.5v-36Z" fill="#173f83"/><path d="M-39 0L0 -19.5 39 0 0 19.5Z" fill="#548ef1"/></g>
+<g transform="translate(807 182)" stroke="#538cca"><path d="M-39 0v15l39 19.5v-15Z" fill="#183964"/><path d="M39 0v15L0 34.5v-15Z" fill="#0e2849"/><path d="M-39 0L0 -19.5 39 0 0 19.5Z" fill="#245185"/></g>
+<g transform="translate(1017 119)" stroke="#538cca"><path d="M-39 0v15l39 19.5v-15Z" fill="#183964"/><path d="M39 0v15L0 34.5v-15Z" fill="#0e2849"/><path d="M-39 0L0 -19.5 39 0 0 19.5Z" fill="#245185"/></g>
+<g transform="translate(975 119)" stroke="#86b4ff"><path d="M-39 0v36l39 19.5v-36Z" fill="#2860ad"/><path d="M39 0v36L0 55.5v-36Z" fill="#173f83"/><path d="M-39 0L0 -19.5 39 0 0 19.5Z" fill="#548ef1"/></g>
+<g transform="translate(933 98)" stroke="#a4ffeb"><path d="M-39 0v78l39 19.5v-78Z" fill="#2dc8b1"/><path d="M39 0v78L0 97.5v-78Z" fill="#158b91"/><path d="M-39 0L0 -19.5 39 0 0 19.5Z" fill="#84ffdb"/></g>
+<g transform="translate(891 161)" stroke="#86b4ff"><path d="M-39 0v36l39 19.5v-36Z" fill="#2860ad"/><path d="M39 0v36L0 55.5v-36Z" fill="#173f83"/><path d="M-39 0L0 -19.5 39 0 0 19.5Z" fill="#548ef1"/></g>
+<g transform="translate(849 203)" stroke="#538cca"><path d="M-39 0v15l39 19.5v-15Z" fill="#183964"/><path d="M39 0v15L0 34.5v-15Z" fill="#0e2849"/><path d="M-39 0L0 -19.5 39 0 0 19.5Z" fill="#245185"/></g>
+<g transform="translate(1059 140)" stroke="#538cca"><path d="M-39 0v15l39 19.5v-15Z" fill="#183964"/><path d="M39 0v15L0 34.5v-15Z" fill="#0e2849"/><path d="M-39 0L0 -19.5 39 0 0 19.5Z" fill="#245185"/></g>
+<g transform="translate(1017 140)" stroke="#86b4ff"><path d="M-39 0v36l39 19.5v-36Z" fill="#2860ad"/><path d="M39 0v36L0 55.5v-36Z" fill="#173f83"/><path d="M-39 0L0 -19.5 39 0 0 19.5Z" fill="#548ef1"/></g>
+<g transform="translate(975 161)" stroke="#86b4ff"><path d="M-39 0v36l39 19.5v-36Z" fill="#2860ad"/><path d="M39 0v36L0 55.5v-36Z" fill="#173f83"/><path d="M-39 0L0 -19.5 39 0 0 19.5Z" fill="#548ef1"/></g>
+<g transform="translate(933 182)" stroke="#86b4ff"><path d="M-39 0v36l39 19.5v-36Z" fill="#2860ad"/><path d="M39 0v36L0 55.5v-36Z" fill="#173f83"/><path d="M-39 0L0 -19.5 39 0 0 19.5Z" fill="#548ef1"/></g>
+<g transform="translate(891 224)" stroke="#538cca"><path d="M-39 0v15l39 19.5v-15Z" fill="#183964"/><path d="M39 0v15L0 34.5v-15Z" fill="#0e2849"/><path d="M-39 0L0 -19.5 39 0 0 19.5Z" fill="#245185"/></g>
+<g transform="translate(1101 161)" stroke="#538cca"><path d="M-39 0v15l39 19.5v-15Z" fill="#183964"/><path d="M39 0v15L0 34.5v-15Z" fill="#0e2849"/><path d="M-39 0L0 -19.5 39 0 0 19.5Z" fill="#245185"/></g>
+<g transform="translate(1059 182)" stroke="#538cca"><path d="M-39 0v15l39 19.5v-15Z" fill="#183964"/><path d="M39 0v15L0 34.5v-15Z" fill="#0e2849"/><path d="M-39 0L0 -19.5 39 0 0 19.5Z" fill="#245185"/></g>
+<g transform="translate(1017 203)" stroke="#538cca"><path d="M-39 0v15l39 19.5v-15Z" fill="#183964"/><path d="M39 0v15L0 34.5v-15Z" fill="#0e2849"/><path d="M-39 0L0 -19.5 39 0 0 19.5Z" fill="#245185"/></g>
+<g transform="translate(975 224)" stroke="#538cca"><path d="M-39 0v15l39 19.5v-15Z" fill="#183964"/><path d="M39 0v15L0 34.5v-15Z" fill="#0e2849"/><path d="M-39 0L0 -19.5 39 0 0 19.5Z" fill="#245185"/></g>
+<g transform="translate(933 245)" stroke="#538cca"><path d="M-39 0v15l39 19.5v-15Z" fill="#183964"/><path d="M39 0v15L0 34.5v-15Z" fill="#0e2849"/><path d="M-39 0L0 -19.5 39 0 0 19.5Z" fill="#245185"/></g>
+</g></svg>

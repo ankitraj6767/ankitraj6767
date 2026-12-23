@@ -1,6 +1,6 @@
 {
   "username": "ankitraj6767",
-  "generated_at_utc": "2026-12-21 21:20:30",
+  "generated_at_utc": "2026-12-23 11:21:15",
   "source": {
     "languages": "GitHub REST languages endpoint",
     "stack_signals": "Detected from package.json, pubspec.yaml, pom.xml, Gradle, Docker, and Supabase files"
@@ -26,17 +26,17 @@
     {
       "name": "ankitraj6767/Eduverse",
       "private": false,
-      "pushed_at": "2026-12-21T20:39:30Z",
-      "bytes": 21480515,
+      "pushed_at": "2026-12-23T11:18:56Z",
+      "bytes": 26429453,
       "languages": {
-        "TypeScript": 8883525,
-        "Dart": 6275689,
-        "Java": 3673274,
-        "JavaScript": 1279723,
-        "PLpgSQL": 745389,
-        "Python": 389903,
-        "Shell": 177964,
-        "CSS": 43745,
+        "TypeScript": 10236831,
+        "Dart": 7418102,
+        "Java": 5665902,
+        "JavaScript": 1288933,
+        "PLpgSQL": 780487,
+        "Python": 730178,
+        "Shell": 253763,
+        "CSS": 43954,
         "Swift": 5064,
         "Dockerfile": 3846,
         "Kotlin": 2355,
@@ -130,119 +130,39 @@
         "React",
         "Supabase"
       ]
-    },
-    {
-      "name": "ankitraj6767/novamart",
-      "private": false,
-      "pushed_at": "2026-08-27T05:36:25Z",
-      "bytes": 2160020,
-      "languages": {
-        "TypeScript": 1358863,
-        "PLpgSQL": 693871,
-        "Dart": 56734,
-        "JavaScript": 46283,
-        "Shell": 2795,
-        "CSS": 951,
-        "Kotlin": 523
-      },
-      "stack_signals": [
-        "Flutter",
-        "Next.js",
-        "PostgreSQL",
-        "React",
-        "Supabase"
-      ]
-    },
-    {
-      "name": "ankitraj6767/non-veg-junction",
-      "private": false,
-      "pushed_at": "2026-09-04T17:37:08Z",
-      "bytes": 2562807,
-      "languages": {
-        "Dart": 1564449,
-        "PLpgSQL": 886666,
-        "TypeScript": 81172,
-        "Shell": 20885,
-        "Ruby": 2782,
-        "Kotlin": 2563,
-        "HTML": 2414,
-        "Swift": 1800,
-        "Objective-C": 76
-      },
-      "stack_signals": [
-        "Flutter",
-        "PostgreSQL",
-        "Razorpay",
-        "React",
-        "Supabase"
-      ]
-    },
-    {
-      "name": "ankitraj6767/ShopHub",
-      "private": false,
-      "pushed_at": "2026-11-11T10:03:47Z",
-      "bytes": 1921905,
-      "languages": {
-        "JavaScript": 1915427,
-        "CSS": 6090,
-        "HTML": 388
-      },
-      "stack_signals": [
-        "MongoDB",
-        "Node.js / Express",
-        "React"
-      ]
-    },
-    {
-      "name": "ankitraj6767/Ankit-PortFolio",
-      "private": false,
-      "pushed_at": "2026-05-06T11:38:48Z",
-      "bytes": 132505,
-      "languages": {
-        "JavaScript": 101655,
-        "CSS": 22737,
-        "HTML": 8113
-      },
-      "stack_signals": [
-        "React",
-        "Tailwind CSS"
-      ]
     }
   ],
-  "total_language_bytes": 54498546,
+  "total_language_bytes": 52670247,
   "languages": {
-    "TypeScript": 17425248,
-    "Dart": 13710259,
-    "Java": 13410362,
-    "PLpgSQL": 4060893,
-    "JavaScript": 3518340,
-    "Shell": 1211484,
-    "Python": 523643,
+    "TypeScript": 17338519,
+    "Java": 15402990,
+    "Dart": 13231489,
+    "PLpgSQL": 2515454,
+    "JavaScript": 1464185,
+    "Shell": 1263603,
+    "Python": 863918,
     "HCL": 267322,
-    "HTML": 143191,
-    "CSS": 127814,
+    "HTML": 132276,
+    "CSS": 98245,
     "C++": 29688,
     "CMake": 20658,
     "PowerShell": 16560,
-    "Swift": 13067,
-    "Ruby": 8260,
-    "Kotlin": 6069,
+    "Swift": 11267,
+    "Ruby": 5478,
     "Dockerfile": 3846,
+    "Kotlin": 2983,
     "C": 1488,
-    "Objective-C": 228,
+    "Objective-C": 152,
     "Batchfile": 126
   },
   "stack_signals": {
-    "React": 9,
-    "PostgreSQL": 6,
-    "Supabase": 4,
-    "Flutter": 3,
-    "Next.js": 3,
+    "React": 5,
+    "PostgreSQL": 4,
     "Docker": 2,
-    "Razorpay": 2,
-    "MongoDB": 1,
-    "Node.js / Express": 1,
-    "Spring Boot": 1,
-    "Tailwind CSS": 1
+    "Next.js": 2,
+    "Supabase": 2,
+    "Flutter": 1,
+    "Razorpay": 1,
+    "Spring Boot": 1
   }
 }

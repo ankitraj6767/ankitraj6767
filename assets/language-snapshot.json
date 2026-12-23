@@ -26,12 +26,12 @@
     "nexora": {
       "push": "2026-12-23T20:41:51Z",
       "languages": {
-        "Java": 9737088,
+        "Java": 9800658,
         "TypeScript": 4869796,
         "Dart": 2978790,
-        "Shell": 979360,
+        "Shell": 984808,
         "HCL": 267322,
-        "PLpgSQL": 148190,
+        "PLpgSQL": 159126,
         "JavaScript": 126148,
         "Python": 100511,
         "CSS": 13173,
@@ -41,7 +41,7 @@
         "Kotlin": 126,
         "Objective-C": 38
       },
-      "settled": false
+      "settled": true
     },
     "Eduverse": {
       "push": "2026-12-23T19:13:55Z",

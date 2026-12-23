@@ -1,22 +1,45 @@
 {
+  "public": [
+    "Ankit-PortFolio",
+    "ankitraj6767",
+    "ankitraj_portfolio",
+    "bitesbox",
+    "CI-CD-learning",
+    "covid19_tracker",
+    "Eduverse",
+    "Interview_DS_Algo",
+    "ledgerpro",
+    "nexora",
+    "non-veg-junction",
+    "novamart",
+    "partofspeech",
+    "restaurant",
+    "Sai-enterprise",
+    "saiEnterprise",
+    "ShopHub",
+    "snakegame",
+    "translator",
+    "weatherApplication"
+  ],
+  "private_count": 40,
   "projects": {
     "Eduverse": {
-      "push": "2026-12-23T17:50:35Z",
+      "push": "2026-12-23T17:43:58Z",
       "languages": {
-        "TypeScript": 10893111,
-        "Dart": 8646897,
-        "Java": 6709645,
+        "TypeScript": 10772168,
+        "Dart": 8409781,
+        "Java": 6624466,
         "JavaScript": 1299231,
-        "Python": 820451,
-        "PLpgSQL": 791627,
-        "Shell": 291097,
+        "PLpgSQL": 788655,
+        "Python": 781638,
+        "Shell": 271928,
         "CSS": 43954,
         "Swift": 5064,
         "Dockerfile": 3846,
         "Kotlin": 2355,
         "Objective-C": 38
       },
-      "settled": false
+      "settled": true
     },
     "nexora": {
       "push": "2026-12-17T16:33:18Z",
@@ -122,6 +145,15 @@
       },
       "settled": true
     },
+    "Ankit-PortFolio": {
+      "push": "2026-05-06T11:38:48Z",
+      "languages": {
+        "JavaScript": 101655,
+        "CSS": 22737,
+        "HTML": 8113
+      },
+      "settled": true
+    },
     "partofspeech": {
       "push": "2026-04-25T00:33:01Z",
       "languages": {
@@ -160,6 +192,22 @@
       },
       "settled": true
     },
+    "CI-CD-learning": {
+      "push": "2025-07-19T04:46:39Z",
+      "languages": {},
+      "settled": true
+    },
+    "saiEnterprise": {
+      "push": "2024-06-01T13:00:42Z",
+      "languages": {
+        "JavaScript": 217896,
+        "CSS": 16451,
+        "SCSS": 10167,
+        "HTML": 1764,
+        "Procfile": 27
+      },
+      "settled": true
+    },
     "Sai-enterprise": {
       "push": "2023-07-16T16:28:20Z",
       "languages": {
@@ -168,6 +216,24 @@
         "SCSS": 10167,
         "HTML": 1764,
         "Procfile": 27
+      },
+      "settled": true
+    },
+    "covid19_tracker": {
+      "push": "2022-09-15T07:45:26Z",
+      "languages": {
+        "JavaScript": 15669,
+        "CSS": 2439,
+        "HTML": 1721
+      },
+      "settled": true
+    },
+    "snakegame": {
+      "push": "2022-08-09T03:54:04Z",
+      "languages": {
+        "JavaScript": 4143,
+        "HTML": 2316,
+        "CSS": 1342
       },
       "settled": true
     }

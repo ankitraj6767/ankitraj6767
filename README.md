@@ -13,6 +13,8 @@ I build **Java 21 and Spring Boot** services for enterprise analytics at **Blue 
 
 ## Project directory
 
+[All repositories and private project categories](#project-activity) · [Featured walkthroughs](#project-walkthroughs)
+
 <p align="center">
 <a href="#eduverse"><img width="49%" src="./assets/projects/eduverse.svg" alt="Eduverse — School management"></a>
 <a href="#novamart"><img width="49%" src="./assets/projects/novamart.svg" alt="NovaMart — Marketplace events"></a><br>
@@ -32,9 +34,48 @@ I build **Java 21 and Spring Boot** services for enterprise analytics at **Blue 
 
 ## Project activity
 
-[![Latest pushes and code distribution across selected public projects](./assets/language-snapshot.svg)](./assets/language-snapshot.json)
+[![Total, public and private repository counts, recent public pushes and language shares](./assets/language-snapshot.svg)](./assets/language-snapshot.json)
 
-<sub>Hourly refresh · Push dates in UTC · Language shares by code size · [Run history](https://github.com/ankitraj6767/ankitraj6767/actions/workflows/update-language-snapshot.yml)</sub>
+<sub>Public count refreshed hourly · Push dates and code size cover public work excluding forks and this profile · [Run history](https://github.com/ankitraj6767/ankitraj6767/actions/workflows/update-language-snapshot.yml)</sub>
+
+### Private projects
+
+My **40 private repositories** span the following areas as of 23 December 2026.
+
+| Area | Projects |
+| --- | --- |
+| Education | School management, admissions, career guidance and classroom tools |
+| Healthcare | Clinic administration, hospital management and patient relationship management |
+| Commerce and operations | Store billing, restaurant management, local delivery and manufacturing |
+| Mobility | Transport and fleet management |
+| Developer tools | Messaging, AI assistants and full-stack experiments |
+| Web and personal apps | Business websites, portfolios, productivity and learning tools |
+
+<details>
+<summary><strong>Browse all 20 public repositories</strong></summary>
+
+- [Ankit-PortFolio](https://github.com/ankitraj6767/Ankit-PortFolio)
+- [ankitraj_portfolio](https://github.com/ankitraj6767/ankitraj_portfolio)
+- [ankitraj6767](https://github.com/ankitraj6767/ankitraj6767) (profile)
+- [bitesbox](https://github.com/ankitraj6767/bitesbox)
+- [CI-CD-learning](https://github.com/ankitraj6767/CI-CD-learning)
+- [covid19_tracker](https://github.com/ankitraj6767/covid19_tracker)
+- [Eduverse](https://github.com/ankitraj6767/Eduverse)
+- [Interview_DS_Algo](https://github.com/ankitraj6767/Interview_DS_Algo) (fork)
+- [ledgerpro](https://github.com/ankitraj6767/ledgerpro)
+- [nexora](https://github.com/ankitraj6767/nexora)
+- [non-veg-junction](https://github.com/ankitraj6767/non-veg-junction)
+- [novamart](https://github.com/ankitraj6767/novamart)
+- [partofspeech](https://github.com/ankitraj6767/partofspeech)
+- [restaurant](https://github.com/ankitraj6767/restaurant)
+- [Sai-enterprise](https://github.com/ankitraj6767/Sai-enterprise)
+- [saiEnterprise](https://github.com/ankitraj6767/saiEnterprise)
+- [ShopHub](https://github.com/ankitraj6767/ShopHub)
+- [snakegame](https://github.com/ankitraj6767/snakegame)
+- [translator](https://github.com/ankitraj6767/translator)
+- [weatherApplication](https://github.com/ankitraj6767/weatherApplication)
+
+</details>
 
 ## Experience
 

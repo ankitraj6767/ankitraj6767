@@ -22,4 +22,4 @@ A database connection can outlive the request that borrowed it. To test tenant i
 
 ## Beyond the backend
 
-[**ShopHub**](https://github.com/ankitraj6767/ShopHub) pairs React, Redux with Express and MongoDB. It covers product comparison, flash sales and checkout. The [payment controller](https://github.com/ankitraj6767/ShopHub/blob/main/backend/controllers/paymentController.js) shows how the store handles Stripe and Razorpay.
+[**ShopHub**](https://github.com/ankitraj6767/ShopHub) uses React and Redux on the frontend, with Express and MongoDB on the backend. It covers product comparison, flash sales and checkout. The [payment controller](https://github.com/ankitraj6767/ShopHub/blob/main/backend/controllers/paymentController.js) shows how the store handles Stripe and Razorpay.

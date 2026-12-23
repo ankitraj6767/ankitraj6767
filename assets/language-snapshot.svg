@@ -1,6 +1,18 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="900" height="400" viewBox="0 0 900 400">
 <title>Repository totals, recent public pushes and public language shares</title>
-<rect width="900" height="400" rx="18" fill="#0c1c30"/>
+<defs>
+<linearGradient id="night" x2="1" y2="1">
+  <stop stop-color="#091123"/><stop offset=".55" stop-color="#142541"/><stop offset="1" stop-color="#091123"/>
+</linearGradient>
+<linearGradient id="rim" x2="1" y2="1">
+  <stop stop-color="#829cba"/><stop offset=".4" stop-color="#223d5b"/><stop offset="1" stop-color="#415777"/>
+</linearGradient>
+<linearGradient id="bevel" x2="0" y2="1">
+  <stop stop-color="white" stop-opacity=".65"/><stop offset=".36" stop-color="white" stop-opacity=".06"/>
+  <stop offset=".7" stop-color="#001027" stop-opacity=".08"/><stop offset="1" stop-color="#001027" stop-opacity=".50"/>
+</linearGradient>
+</defs>
+<rect x="1" y="1" width="898" height="398" rx="22" fill="url(#night)" stroke="url(#rim)" stroke-width="2"/>
 <g font-family="Arial,Helvetica,sans-serif" fill="#eef6ff">
 <text x="32" y="59" text-anchor="start" fill="#71f0d0" font-size="44">60</text>
 <text x="101" y="56" text-anchor="start" fill="#e4edff" font-size="25">repositories</text>
@@ -17,27 +29,27 @@
 <text x="316" y="119" text-anchor="start" fill="#abc4e1" font-size="20">2026-12-17</text>
 <text x="600" y="89" text-anchor="start" fill="#eef6ff" font-size="20">LedgerPro</text>
 <text x="600" y="119" text-anchor="start" fill="#abc4e1" font-size="20">2026-12-16</text>
-<rect x="32.00" y="150" width="267.97" height="14" fill="#71f0d0"/>
+<rect x="32.00" y="150" width="267.97" height="17" rx="0" fill="#71f0d0"/><rect x="32.00" y="150" width="267.97" height="17" rx="0" fill="url(#bevel)"/>
 <circle cx="39" cy="209" r="7" fill="#71f0d0"/>
 <text x="58" y="216" text-anchor="start" fill="#eef6ff" font-size="21">TypeScript</text>
 <text x="271" y="216" text-anchor="end" fill="#71f0d0" font-size="21">32.1%</text>
-<rect x="299.97" y="150" width="211.28" height="14" fill="#7fb2ff"/>
+<rect x="299.97" y="150" width="211.28" height="17" rx="0" fill="#7fb2ff"/><rect x="299.97" y="150" width="211.28" height="17" rx="0" fill="url(#bevel)"/>
 <circle cx="323" cy="209" r="7" fill="#7fb2ff"/>
 <text x="342" y="216" text-anchor="start" fill="#eef6ff" font-size="21">Java</text>
 <text x="555" y="216" text-anchor="end" fill="#7fb2ff" font-size="21">25.3%</text>
-<rect x="511.24" y="150" width="206.58" height="14" fill="#bbabff"/>
+<rect x="511.24" y="150" width="206.58" height="17" rx="0" fill="#bbabff"/><rect x="511.24" y="150" width="206.58" height="17" rx="0" fill="url(#bevel)"/>
 <circle cx="607" cy="209" r="7" fill="#bbabff"/>
 <text x="626" y="216" text-anchor="start" fill="#eef6ff" font-size="21">Dart</text>
 <text x="839" y="216" text-anchor="end" fill="#bbabff" font-size="21">24.7%</text>
-<rect x="717.83" y="150" width="53.65" height="14" fill="#ffb875"/>
+<rect x="717.83" y="150" width="53.65" height="17" rx="0" fill="#ffb875"/><rect x="717.83" y="150" width="53.65" height="17" rx="0" fill="url(#bevel)"/>
 <circle cx="39" cy="260" r="7" fill="#ffb875"/>
 <text x="58" y="267" text-anchor="start" fill="#eef6ff" font-size="21">JavaScript</text>
 <text x="271" y="267" text-anchor="end" fill="#ffb875" font-size="21">6.4%</text>
-<rect x="771.47" y="150" width="52.76" height="14" fill="#ff98b4"/>
+<rect x="771.47" y="150" width="52.76" height="17" rx="0" fill="#ff98b4"/><rect x="771.47" y="150" width="52.76" height="17" rx="0" fill="url(#bevel)"/>
 <circle cx="323" cy="260" r="7" fill="#ff98b4"/>
 <text x="342" y="267" text-anchor="start" fill="#eef6ff" font-size="21">PLpgSQL</text>
 <text x="555" y="267" text-anchor="end" fill="#ff98b4" font-size="21">6.3%</text>
-<rect x="824.23" y="150" width="43.77" height="14" fill="#8296af"/>
+<rect x="824.23" y="150" width="43.77" height="17" rx="0" fill="#8296af"/><rect x="824.23" y="150" width="43.77" height="17" rx="0" fill="url(#bevel)"/>
 <circle cx="607" cy="260" r="7" fill="#8296af"/>
 <text x="626" y="267" text-anchor="start" fill="#eef6ff" font-size="21">Other</text>
 <text x="839" y="267" text-anchor="end" fill="#8296af" font-size="21">5.2%</text>

@@ -1,4 +1,4 @@
-![Ankit Raj — Software Engineer at Blue Yonder, focused on backend systems](./assets/ankit-raj.svg)
+![Ankit Raj — Software Engineer at Blue Yonder · Java 21, Spring Boot and distributed systems](./assets/ankit-raj.svg)
 
 [**Codeforces**](https://codeforces.com/profile/ankitraj803120) &nbsp; · &nbsp; [**LeetCode**](https://leetcode.com/u/smartwinner/) &nbsp; · &nbsp; [Projects](#project-directory) &nbsp; · &nbsp; [Experience](#experience) &nbsp; · &nbsp; [Tech stack](#tech-stack) &nbsp; · &nbsp; [LinkedIn](https://www.linkedin.com/in/ankit-raj-427510216/)
 
@@ -12,6 +12,8 @@ I build **Java 21 and Spring Boot** services for enterprise analytics at **Blue 
 [**Codeforces** · ankitraj803120](https://codeforces.com/profile/ankitraj803120) &nbsp; / &nbsp; [Rating history](https://codeforces.com/contests/with/ankitraj803120) &nbsp; · &nbsp; [**LeetCode** · smartwinner](https://leetcode.com/u/smartwinner/)
 
 ## Project directory
+
+Select a project to explore its architecture, source code and design decisions.
 
 [All repositories and private project categories](#project-activity) · [Featured walkthroughs](#project-walkthroughs)
 

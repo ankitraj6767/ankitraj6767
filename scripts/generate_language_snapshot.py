@@ -5,6 +5,8 @@ import time
 from collections import Counter
 from html import escape
 from pathlib import Path
+
+from profile_graphics import bar, panel
 from urllib.request import Request, urlopen
 from urllib.error import HTTPError, URLError
 
@@ -84,7 +86,7 @@ def render(public, projects):
     colors = ["#71f0d0", "#7fb2ff", "#bbabff", "#ffb875", "#ff98b4", "#8296af"]
     parts = ['<svg xmlns="http://www.w3.org/2000/svg" width="900" height="400" viewBox="0 0 900 400">',
              '<title>Repository totals, recent public pushes and public language shares</title>',
-             '<rect width="900" height="400" rx="18" fill="#0c1c30"/>',
+             panel(900, 400),
              '<g font-family="Arial,Helvetica,sans-serif" fill="#eef6ff">']
 
     def label(x, y, value, color="#eef6ff", size=22, anchor="start"):
@@ -110,7 +112,7 @@ def render(public, projects):
         share = count / sum(totals.values())
         width = share * 836
         color = colors[i]
-        parts.append(f'<rect x="{x:.2f}" y="150" width="{width:.2f}" height="14" fill="{color}"/>')
+        parts.append(bar(x, 150, width, 17, color))
         x += width
         col, y = 32 + (i % 3) * 284, 216 + (i // 3) * 51
         parts.append(f'<circle cx="{col+7}" cy="{y-7}" r="7" fill="{color}"/>')

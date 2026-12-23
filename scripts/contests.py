@@ -2,6 +2,8 @@
 import json
 from html import escape
 from pathlib import Path
+
+from profile_graphics import bar, panel
 from urllib.parse import urlencode
 from urllib.request import Request, urlopen
 
@@ -22,7 +24,7 @@ def label(x, y, text, size=23, color="#f3f7ff", bold=False, align="start"):
 def card(title, content):
     return f"""<svg xmlns="http://www.w3.org/2000/svg" width="600" height="366" viewBox="0 0 600 366">
 <title>{escape(title)}</title>
-<rect width="600" height="366" rx="22" fill="#0e2036"/>
+{panel(600, 366)}
 <g font-family="Arial, Helvetica, sans-serif">{content}</g></svg>
 """
 
@@ -47,6 +49,7 @@ def codeforces():
     line = "M" + " L".join(f"{x:.2f} {y:.2f}" for x,y in points)
     s += '<defs><linearGradient id="area" x2="0" y2="1"><stop stop-color="#45dfc1" stop-opacity=".4"/><stop offset="1" stop-color="#45dfc1" stop-opacity="0"/></linearGradient></defs>'
     s += f'<path d="{line} L566 289 H34 Z" fill="url(#area)"/>'
+    s += f'<path d="{line}" transform="translate(0 7)" stroke="#061326" stroke-width="8" fill="none" stroke-linejoin="round"/>'
     s += f'<path d="{line}" stroke="{mint}" stroke-width="5" fill="none" stroke-linejoin="round"/>'
     s += f'<circle cx="566" cy="{points[-1][1]}" r="7" fill="{mint}"/>'
     s += label(32, 331, f"{len(ratings)} rated contests", 24, "#b4c9df")
@@ -72,7 +75,7 @@ def leetcode():
         s += label(32,y+8,name,24,"#c7d9ed")
         s += f'<rect x="149" y="{y-11}" width="318" height="20" rx="10" fill="#223b56"/>'
         w = 318*counts[name]/max(counts[k] for k in ("Easy","Medium","Hard"))
-        s += f'<rect x="149" y="{y-11}" width="{w:.1f}" height="20" rx="10" fill="{color}"/>'
+        s += bar(149, y-11, w, 20, color, 10)
         s += label(568,y+9,counts[name],27,color,True,"end")
     return card("LeetCode problems solved by difficulty", s)
 

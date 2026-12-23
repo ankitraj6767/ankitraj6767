@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="183" viewBox="0 0 600 183">
+<title>Real-time Translator — Progressive text</title>
+<rect width="600" height="183" rx="19" fill="#0e2036"/>
+<rect x="25" y="29" width="80" height="80" rx="21" fill="#72efcf" fill-opacity=".11"/>
+<path transform="translate(41 45) scale(2)" d="M2 5h12M8 2v3M4 9l7 7M12 5Q10 14 3 17 M12 21l5-12 5 12M14 17h6" stroke="#72efcf" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M541 53l22-22m-19 0h19v19" stroke="#72efcf" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<g font-family="Arial,Helvetica,sans-serif">
+<text x="128" y="61" fill="#f5f9ff" font-size="34" font-weight="700">Real-time Translator</text>
+<text x="128" y="102" fill="#c5d7eb" font-size="28">Progressive text</text>
+<text x="128" y="151" fill="#72efcf" font-size="25">Next.js · TypeScript</text>
+</g></svg>

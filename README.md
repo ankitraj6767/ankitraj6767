@@ -1,31 +1,40 @@
 ![Ankit Raj — Software Engineer at Blue Yonder, focused on backend systems](./assets/ankit-raj.svg)
 
-**[Experience](#experience)** &nbsp; · &nbsp; **[Projects](#project-directory)** &nbsp; · &nbsp; **[Tech stack](#tech-stack)** &nbsp; · &nbsp; **[Algorithms](#algorithms)** &nbsp; · &nbsp; [LinkedIn](https://www.linkedin.com/in/ankit-raj-427510216/) &nbsp; · &nbsp; [Portfolio source](https://github.com/ankitraj6767/ankitraj_portfolio)
+[**Codeforces**](https://codeforces.com/profile/ankitraj803120) &nbsp; · &nbsp; [**LeetCode**](https://leetcode.com/u/smartwinner/) &nbsp; · &nbsp; [Projects](#project-directory) &nbsp; · &nbsp; [Experience](#experience) &nbsp; · &nbsp; [Tech stack](#tech-stack) &nbsp; · &nbsp; [LinkedIn](https://www.linkedin.com/in/ankit-raj-427510216/)
 
 I build **Java 21 and Spring Boot** services for enterprise analytics at **Blue Yonder**. Outside work, I build web and mobile products with PostgreSQL, React and Flutter.
 
-An analyst reopens a report. A customer taps **Pay** twice. A shop owner records an expense while offline. In each case, the backend has to remember exactly what happened and decide what can safely happen next.
+## Competitive programming
+
+<a href="https://codeforces.com/profile/ankitraj803120"><img width="49%" src="./assets/codeforces.svg" alt="Codeforces — peak rating and contest history for ankitraj803120"></a>
+<a href="https://leetcode.com/u/smartwinner/"><img width="49%" src="./assets/leetcode.svg" alt="LeetCode — problems solved by difficulty for smartwinner"></a>
+
+[**Codeforces** · ankitraj803120](https://codeforces.com/profile/ankitraj803120) &nbsp; / &nbsp; [Rating history](https://codeforces.com/contests/with/ankitraj803120) &nbsp; · &nbsp; [**LeetCode** · smartwinner](https://leetcode.com/u/smartwinner/)
+
+## Project directory
+
+<p align="center">
+<a href="#eduverse"><img width="49%" src="./assets/projects/eduverse.svg" alt="Eduverse — School management"></a>
+<a href="#novamart"><img width="49%" src="./assets/projects/novamart.svg" alt="NovaMart — Marketplace events"></a><br>
+<a href="#bites-box"><img width="49%" src="./assets/projects/bites-box.svg" alt="Bites Box — Restaurant payments"></a>
+<a href="#nonveg-junction"><img width="49%" src="./assets/projects/nonveg-junction.svg" alt="NonVeg Junction — Inventory reservations"></a><br>
+<a href="#shophub"><img width="49%" src="./assets/projects/shophub.svg" alt="ShopHub — Online shopping"></a>
+<a href="#ledgerpro"><img width="49%" src="./assets/projects/ledgerpro.svg" alt="LedgerPro — Offline bookkeeping"></a><br>
+<a href="#nexora"><img width="49%" src="./assets/projects/nexora.svg" alt="Nexora — Social feeds"></a>
+<a href="#savoria"><img width="49%" src="./assets/projects/savoria.svg" alt="Savoria — Table reservations"></a><br>
+<a href="#real-time-translator"><img width="49%" src="./assets/projects/real-time-translator.svg" alt="Real-time Translator — Progressive text"></a>
+<a href="#forecastx"><img width="49%" src="./assets/projects/forecastx.svg" alt="ForecastX — Weather and air quality"></a><br>
+<a href="#engineering-portfolio"><img width="49%" src="./assets/projects/engineering-portfolio.svg" alt="Engineering portfolio — Systems simulations"></a>
+<a href="#sai-enterprises"><img width="49%" src="./assets/projects/sai-enterprises.svg" alt="Sai Enterprises — Order management"></a><br>
+<a href="#parts-of-speech"><img width="49%" src="./assets/projects/parts-of-speech.svg" alt="Parts of Speech — Interactive lessons"></a>
+<a href="https://github.com/ankitraj6767?tab=repositories"><img width="49%" src="./assets/projects/all-repositories.svg" alt="All repositories — Explore the source"></a><br>
+</p>
 
 ## Project activity
 
 [![Latest pushes and code distribution across selected public projects](./assets/language-snapshot.svg)](./assets/language-snapshot.json)
 
-<sub>Hourly refresh · Push dates in UTC · Percentages represent bytes of code across the projects below. [Refresh history](https://github.com/ankitraj6767/ankitraj6767/actions/workflows/update-language-snapshot.yml) · [How it works](./scripts/generate_language_snapshot.py)</sub>
-
-## Project directory
-
-**Backend systems**  
-[Eduverse](#eduverse) · School isolation &nbsp; / &nbsp; [NovaMart](#novamart) · Reliable events &nbsp; / &nbsp; [LedgerPro](#ledgerpro) · Offline writes
-
-**Commerce and operations**  
-[Bites Box](#bites-box) · Payment retries &nbsp; / &nbsp; [NonVeg Junction](#nonveg-junction) · Stock reservations &nbsp; / &nbsp; [ShopHub](#shophub) · Checkout  
-[Savoria](#savoria) · Table bookings &nbsp; / &nbsp; [Sai Enterprises](#sai-enterprises) · Order management
-
-**Web and mobile experiences**  
-[Nexora](#nexora) · Feed pagination &nbsp; / &nbsp; [Real-time Translator](#real-time-translator) · Streaming text &nbsp; / &nbsp; [ForecastX](#forecastx) · Weather data
-
-**Developer tools and learning**  
-[Engineering portfolio](#engineering-portfolio) · Systems simulations &nbsp; / &nbsp; [Parts of Speech](#parts-of-speech) · Interactive lessons
+<sub>Hourly refresh · Push dates in UTC · Language shares by code size · [Run history](https://github.com/ankitraj6767/ankitraj6767/actions/workflows/update-language-snapshot.yml)</sub>
 
 ## Experience
 
@@ -48,6 +57,8 @@ My work spans the services that query, save and export those views.
 I started on the backend integration team, contributing to Java and Spring services and maintaining JSON and YAML configurations for logical models. That work taught me to trace a change from a metadata definition through the API to the view an analyst sees.
 
 ## Project walkthroughs
+
+[↑ Project directory](#project-directory)
 
 ### Eduverse
 
@@ -304,7 +315,7 @@ I split a grammar course into individual lesson pages and gave them a shared qui
 
 ## Algorithms
 
-I studied Computer Science and Engineering at **NIT Silchar** and practise competitive programming on [LeetCode](https://leetcode.com/u/smartwinner/), where I earned the **Knight** badge.
+I studied Computer Science and Engineering at **NIT Silchar**. I reached [**Candidate Master on Codeforces**](https://codeforces.com/profile/ankitraj803120) and earned the [**Knight badge on LeetCode**](https://leetcode.com/u/smartwinner/).
 
 I usually start with a straightforward solution in C++, identify the repeated work and then look for a better representation. Two questions I carry over into backend work are *what must stay true after each operation?* and *what happens when the input grows?* For inventory, the first question gives me a rule to test after every reservation. The second tells me to look for contention when many customers want the same item.
 

@@ -36,14 +36,17 @@ jobs:
           GITHUB_TOKEN: ${{ github.token }}
         run: python scripts/generate_language_snapshot.py
 
+      - name: Refresh public contest charts
+        run: python scripts/contests.py
+
       - name: Commit generated snapshot
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add assets/language-snapshot.svg assets/language-snapshot.json
+          git add assets/language-snapshot.svg assets/language-snapshot.json assets/codeforces.svg assets/leetcode.svg
           if git diff --cached --quiet; then
             echo "Language snapshot is already up to date."
           else
-            git commit -m "Update language snapshot [skip ci]"
+            git commit -m "Refresh public profile charts [skip ci]"
             git push
           fi

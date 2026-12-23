@@ -23,10 +23,10 @@
 <path d="M32 86H868" stroke="#304660"/><g transform="translate(0 92)">
 <text x="32" y="43" text-anchor="start" fill="#71f0d0" font-size="25">Latest public pushes</text>
 <text x="868" y="43" text-anchor="end" fill="#9eb6d4" font-size="19">UTC</text>
-<text x="32" y="89" text-anchor="start" fill="#eef6ff" font-size="20">Eduverse</text>
+<text x="32" y="89" text-anchor="start" fill="#eef6ff" font-size="20">Nexora</text>
 <text x="32" y="119" text-anchor="start" fill="#abc4e1" font-size="20">2026-12-23</text>
-<text x="316" y="89" text-anchor="start" fill="#eef6ff" font-size="20">Nexora</text>
-<text x="316" y="119" text-anchor="start" fill="#abc4e1" font-size="20">2026-12-17</text>
+<text x="316" y="89" text-anchor="start" fill="#eef6ff" font-size="20">Eduverse</text>
+<text x="316" y="119" text-anchor="start" fill="#abc4e1" font-size="20">2026-12-23</text>
 <text x="600" y="89" text-anchor="start" fill="#eef6ff" font-size="20">LedgerPro</text>
 <text x="600" y="119" text-anchor="start" fill="#abc4e1" font-size="20">2026-12-16</text>
 <rect x="32.00" y="150" width="266.95" height="17" rx="0" fill="#71f0d0"/><rect x="32.00" y="150" width="266.95" height="17" rx="0" fill="url(#bevel)"/>

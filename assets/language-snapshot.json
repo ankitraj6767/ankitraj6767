@@ -24,22 +24,22 @@
   "private_count": 40,
   "projects": {
     "Eduverse": {
-      "push": "2026-12-23T17:43:58Z",
+      "push": "2026-12-23T17:56:03Z",
       "languages": {
-        "TypeScript": 10772168,
-        "Dart": 8409781,
-        "Java": 6624466,
+        "TypeScript": 10893111,
+        "Dart": 8646897,
+        "Java": 6709645,
         "JavaScript": 1299231,
-        "PLpgSQL": 788655,
-        "Python": 781638,
-        "Shell": 271928,
+        "Python": 820451,
+        "PLpgSQL": 791627,
+        "Shell": 291097,
         "CSS": 43954,
         "Swift": 5064,
         "Dockerfile": 3846,
         "Kotlin": 2355,
         "Objective-C": 38
       },
-      "settled": true
+      "settled": false
     },
     "nexora": {
       "push": "2026-12-17T16:33:18Z",

@@ -24,7 +24,7 @@
   "private_count": 40,
   "projects": {
     "Eduverse": {
-      "push": "2026-12-24T18:34:31Z",
+      "push": "2026-12-24T22:20:13Z",
       "languages": {
         "TypeScript": 10992717,
         "Dart": 9817986,
@@ -39,7 +39,7 @@
         "Kotlin": 2355,
         "Objective-C": 38
       },
-      "settled": true
+      "settled": false
     },
     "ledgerpro": {
       "push": "2026-12-24T18:15:36Z",

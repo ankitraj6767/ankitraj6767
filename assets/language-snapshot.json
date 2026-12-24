@@ -24,15 +24,15 @@
   "private_count": 40,
   "projects": {
     "Eduverse": {
-      "push": "2026-12-24T18:19:05Z",
+      "push": "2026-12-24T18:34:31Z",
       "languages": {
-        "TypeScript": 10940981,
-        "Dart": 9703222,
-        "Java": 7108170,
-        "Python": 1362451,
+        "TypeScript": 10992717,
+        "Dart": 9817986,
+        "Java": 7201864,
+        "Python": 1555666,
         "JavaScript": 1299231,
-        "PLpgSQL": 820677,
-        "Shell": 361114,
+        "PLpgSQL": 829962,
+        "Shell": 382055,
         "CSS": 43954,
         "Swift": 5064,
         "Dockerfile": 3846,
@@ -44,7 +44,7 @@
     "ledgerpro": {
       "push": "2026-12-24T18:15:36Z",
       "languages": {
-        "Dart": 1409120,
+        "Dart": 1390305,
         "PLpgSQL": 203031,
         "HTML": 130745,
         "C++": 29688,
@@ -60,7 +60,7 @@
         "Batchfile": 126,
         "Objective-C": 38
       },
-      "settled": false
+      "settled": true
     },
     "nexora": {
       "push": "2026-12-23T20:41:51Z",

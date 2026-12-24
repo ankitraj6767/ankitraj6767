@@ -24,9 +24,9 @@
   "private_count": 40,
   "projects": {
     "ledgerpro": {
-      "push": "2026-12-24T07:15:53Z",
+      "push": "2026-12-24T07:29:15Z",
       "languages": {
-        "Dart": 1390305,
+        "Dart": 1409120,
         "PLpgSQL": 203031,
         "HTML": 130745,
         "C++": 29688,

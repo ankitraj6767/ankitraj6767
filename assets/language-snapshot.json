@@ -23,6 +23,27 @@
   ],
   "private_count": 40,
   "projects": {
+    "ledgerpro": {
+      "push": "2026-12-24T07:15:53Z",
+      "languages": {
+        "Dart": 1390305,
+        "PLpgSQL": 203031,
+        "HTML": 130745,
+        "C++": 29688,
+        "CMake": 20658,
+        "PowerShell": 16560,
+        "TypeScript": 15772,
+        "Shell": 14390,
+        "Python": 8633,
+        "Swift": 3500,
+        "Ruby": 2688,
+        "C": 1488,
+        "Kotlin": 378,
+        "Batchfile": 126,
+        "Objective-C": 38
+      },
+      "settled": false
+    },
     "nexora": {
       "push": "2026-12-23T20:41:51Z",
       "languages": {
@@ -57,27 +78,6 @@
         "Swift": 5064,
         "Dockerfile": 3846,
         "Kotlin": 2355,
-        "Objective-C": 38
-      },
-      "settled": true
-    },
-    "ledgerpro": {
-      "push": "2026-12-16T14:52:09Z",
-      "languages": {
-        "Dart": 1390305,
-        "PLpgSQL": 203031,
-        "HTML": 130745,
-        "C++": 29688,
-        "CMake": 20658,
-        "PowerShell": 16560,
-        "TypeScript": 15772,
-        "Shell": 14390,
-        "Python": 8633,
-        "Swift": 3500,
-        "Ruby": 2688,
-        "C": 1488,
-        "Kotlin": 378,
-        "Batchfile": 126,
         "Objective-C": 38
       },
       "settled": true

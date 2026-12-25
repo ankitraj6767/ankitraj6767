@@ -1,5 +1,6 @@
 {
   "public": [
+    "admissionsathi",
     "Ankit-PortFolio",
     "ankitraj6767",
     "ankitraj_portfolio",
@@ -23,13 +24,43 @@
   ],
   "private_count": 40,
   "projects": {
-    "Eduverse": {
-      "push": "2026-12-25T18:13:30Z",
+    "nexora": {
+      "push": "2026-12-25T19:03:27Z",
       "languages": {
-        "TypeScript": 11148191,
-        "Dart": 10811253,
-        "Java": 7570781,
-        "Python": 2489668,
+        "Java": 10087780,
+        "TypeScript": 5051130,
+        "Dart": 3086345,
+        "Shell": 999675,
+        "HCL": 267322,
+        "PLpgSQL": 160340,
+        "JavaScript": 126148,
+        "Python": 112832,
+        "CSS": 13173,
+        "HTML": 1531,
+        "Ruby": 1389,
+        "Swift": 900,
+        "Kotlin": 126,
+        "Objective-C": 38
+      },
+      "settled": false
+    },
+    "admissionsathi": {
+      "push": "2026-12-25T18:56:08Z",
+      "languages": {
+        "TypeScript": 3608443,
+        "CSS": 13874,
+        "JavaScript": 12165,
+        "Shell": 2842
+      },
+      "settled": false
+    },
+    "Eduverse": {
+      "push": "2026-12-25T18:45:54Z",
+      "languages": {
+        "TypeScript": 11167794,
+        "Dart": 10816032,
+        "Java": 7598602,
+        "Python": 2526676,
         "JavaScript": 1302916,
         "PLpgSQL": 858233,
         "Shell": 465255,
@@ -37,26 +68,6 @@
         "Swift": 5064,
         "Dockerfile": 3846,
         "Kotlin": 2355,
-        "Objective-C": 38
-      },
-      "settled": false
-    },
-    "nexora": {
-      "push": "2026-12-25T18:09:47Z",
-      "languages": {
-        "Java": 9800658,
-        "TypeScript": 4869796,
-        "Dart": 2978790,
-        "Shell": 984808,
-        "HCL": 267322,
-        "PLpgSQL": 159126,
-        "JavaScript": 126148,
-        "Python": 100511,
-        "CSS": 13173,
-        "HTML": 1531,
-        "Ruby": 1389,
-        "Swift": 900,
-        "Kotlin": 126,
         "Objective-C": 38
       },
       "settled": false

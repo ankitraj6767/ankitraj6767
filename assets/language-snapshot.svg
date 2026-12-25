@@ -14,43 +14,43 @@
 </defs>
 <rect x="1" y="1" width="898" height="398" rx="22" fill="url(#night)" stroke="url(#rim)" stroke-width="2"/>
 <g font-family="Arial,Helvetica,sans-serif" fill="#eef6ff">
-<text x="32" y="59" text-anchor="start" fill="#71f0d0" font-size="44">60</text>
+<text x="32" y="59" text-anchor="start" fill="#71f0d0" font-size="44">61</text>
 <text x="101" y="56" text-anchor="start" fill="#e4edff" font-size="25">repositories</text>
-<text x="316" y="59" text-anchor="start" fill="#88b6ff" font-size="44">20</text>
+<text x="316" y="59" text-anchor="start" fill="#88b6ff" font-size="44">21</text>
 <text x="385" y="56" text-anchor="start" fill="#e4edff" font-size="25">public</text>
 <text x="600" y="59" text-anchor="start" fill="#c2afff" font-size="44">40</text>
 <text x="669" y="56" text-anchor="start" fill="#e4edff" font-size="25">private</text>
 <path d="M32 86H868" stroke="#304660"/><g transform="translate(0 92)">
 <text x="32" y="43" text-anchor="start" fill="#71f0d0" font-size="25">Latest public pushes</text>
 <text x="868" y="43" text-anchor="end" fill="#9eb6d4" font-size="19">UTC</text>
-<text x="32" y="89" text-anchor="start" fill="#eef6ff" font-size="20">Eduverse</text>
+<text x="32" y="89" text-anchor="start" fill="#eef6ff" font-size="20">Nexora</text>
 <text x="32" y="119" text-anchor="start" fill="#abc4e1" font-size="20">2026-12-25</text>
-<text x="316" y="89" text-anchor="start" fill="#eef6ff" font-size="20">Nexora</text>
+<text x="316" y="89" text-anchor="start" fill="#eef6ff" font-size="20">admissionsathi</text>
 <text x="316" y="119" text-anchor="start" fill="#abc4e1" font-size="20">2026-12-25</text>
-<text x="600" y="89" text-anchor="start" fill="#eef6ff" font-size="20">LedgerPro</text>
-<text x="600" y="119" text-anchor="start" fill="#abc4e1" font-size="20">2026-12-24</text>
-<rect x="32.00" y="150" width="250.91" height="17" rx="0" fill="#71f0d0"/><rect x="32.00" y="150" width="250.91" height="17" rx="0" fill="url(#bevel)"/>
+<text x="600" y="89" text-anchor="start" fill="#eef6ff" font-size="20">Eduverse</text>
+<text x="600" y="119" text-anchor="start" fill="#abc4e1" font-size="20">2026-12-25</text>
+<rect x="32.00" y="150" width="279.00" height="17" rx="0" fill="#71f0d0"/><rect x="32.00" y="150" width="279.00" height="17" rx="0" fill="url(#bevel)"/>
 <circle cx="39" cy="209" r="7" fill="#71f0d0"/>
 <text x="58" y="216" text-anchor="start" fill="#eef6ff" font-size="21">TypeScript</text>
-<text x="271" y="216" text-anchor="end" fill="#71f0d0" font-size="21">30.0%</text>
-<rect x="282.91" y="150" width="216.82" height="17" rx="0" fill="#7fb2ff"/><rect x="282.91" y="150" width="216.82" height="17" rx="0" fill="url(#bevel)"/>
+<text x="271" y="216" text-anchor="end" fill="#71f0d0" font-size="21">33.4%</text>
+<rect x="311.00" y="150" width="205.50" height="17" rx="0" fill="#7fb2ff"/><rect x="311.00" y="150" width="205.50" height="17" rx="0" fill="url(#bevel)"/>
 <circle cx="323" cy="209" r="7" fill="#7fb2ff"/>
 <text x="342" y="216" text-anchor="start" fill="#eef6ff" font-size="21">Dart</text>
-<text x="555" y="216" text-anchor="end" fill="#7fb2ff" font-size="21">25.9%</text>
-<rect x="499.72" y="150" width="206.42" height="17" rx="0" fill="#bbabff"/><rect x="499.72" y="150" width="206.42" height="17" rx="0" fill="url(#bevel)"/>
+<text x="555" y="216" text-anchor="end" fill="#7fb2ff" font-size="21">24.6%</text>
+<rect x="516.50" y="150" width="197.98" height="17" rx="0" fill="#bbabff"/><rect x="516.50" y="150" width="197.98" height="17" rx="0" fill="url(#bevel)"/>
 <circle cx="607" cy="209" r="7" fill="#bbabff"/>
 <text x="626" y="216" text-anchor="start" fill="#eef6ff" font-size="21">Java</text>
-<text x="839" y="216" text-anchor="end" fill="#bbabff" font-size="21">24.7%</text>
-<rect x="706.15" y="150" width="49.73" height="17" rx="0" fill="#ffb875"/><rect x="706.15" y="150" width="49.73" height="17" rx="0" fill="url(#bevel)"/>
+<text x="839" y="216" text-anchor="end" fill="#bbabff" font-size="21">23.7%</text>
+<rect x="714.48" y="150" width="46.93" height="17" rx="0" fill="#ffb875"/><rect x="714.48" y="150" width="46.93" height="17" rx="0" fill="url(#bevel)"/>
 <circle cx="39" cy="260" r="7" fill="#ffb875"/>
-<text x="58" y="267" text-anchor="start" fill="#eef6ff" font-size="21">PLpgSQL</text>
-<text x="271" y="267" text-anchor="end" fill="#ffb875" font-size="21">5.9%</text>
-<rect x="755.88" y="150" width="49.67" height="17" rx="0" fill="#ff98b4"/><rect x="755.88" y="150" width="49.67" height="17" rx="0" fill="url(#bevel)"/>
+<text x="58" y="267" text-anchor="start" fill="#eef6ff" font-size="21">JavaScript</text>
+<text x="271" y="267" text-anchor="end" fill="#ffb875" font-size="21">5.6%</text>
+<rect x="761.41" y="150" width="46.86" height="17" rx="0" fill="#ff98b4"/><rect x="761.41" y="150" width="46.86" height="17" rx="0" fill="url(#bevel)"/>
 <circle cx="323" cy="260" r="7" fill="#ff98b4"/>
-<text x="342" y="267" text-anchor="start" fill="#eef6ff" font-size="21">JavaScript</text>
-<text x="555" y="267" text-anchor="end" fill="#ff98b4" font-size="21">5.9%</text>
-<rect x="805.55" y="150" width="62.45" height="17" rx="0" fill="#8296af"/><rect x="805.55" y="150" width="62.45" height="17" rx="0" fill="url(#bevel)"/>
+<text x="342" y="267" text-anchor="start" fill="#eef6ff" font-size="21">PLpgSQL</text>
+<text x="555" y="267" text-anchor="end" fill="#ff98b4" font-size="21">5.6%</text>
+<rect x="808.26" y="150" width="59.74" height="17" rx="0" fill="#8296af"/><rect x="808.26" y="150" width="59.74" height="17" rx="0" fill="url(#bevel)"/>
 <circle cx="607" cy="260" r="7" fill="#8296af"/>
 <text x="626" y="267" text-anchor="start" fill="#eef6ff" font-size="21">Other</text>
-<text x="839" y="267" text-anchor="end" fill="#8296af" font-size="21">7.5%</text>
+<text x="839" y="267" text-anchor="end" fill="#8296af" font-size="21">7.1%</text>
 </g></g></svg>

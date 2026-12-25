@@ -25,26 +25,26 @@
   "private_count": 40,
   "projects": {
     "admissionsathi": {
-      "push": "2026-12-25T21:12:31Z",
+      "push": "2026-12-25T22:20:01Z",
       "languages": {
-        "TypeScript": 5168001,
-        "JavaScript": 172040,
-        "CSS": 13874,
+        "TypeScript": 6659726,
+        "JavaScript": 251740,
+        "CSS": 14078,
         "Shell": 3450
       },
       "settled": false
     },
     "nexora": {
-      "push": "2026-12-25T21:00:40Z",
+      "push": "2026-12-25T21:52:41Z",
       "languages": {
-        "Java": 10487058,
-        "TypeScript": 5782967,
-        "Dart": 3377027,
-        "Shell": 999604,
+        "Java": 10588627,
+        "TypeScript": 5998795,
+        "Dart": 3446361,
+        "Shell": 1001436,
         "HCL": 267322,
         "PLpgSQL": 160340,
         "JavaScript": 126148,
-        "Python": 121740,
+        "Python": 122115,
         "CSS": 13173,
         "HTML": 1531,
         "Ruby": 1389,

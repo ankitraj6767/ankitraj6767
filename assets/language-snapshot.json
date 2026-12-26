@@ -24,44 +24,13 @@
   ],
   "private_count": 40,
   "projects": {
-    "nexora": {
-      "push": "2026-12-26T22:19:22Z",
-      "languages": {
-        "Java": 11225451,
-        "TypeScript": 8200794,
-        "Dart": 4086649,
-        "Shell": 1020577,
-        "HCL": 267322,
-        "Python": 176827,
-        "PLpgSQL": 160340,
-        "JavaScript": 137415,
-        "CSS": 13173,
-        "Swift": 3389,
-        "HTML": 1531,
-        "Ruby": 1389,
-        "Kotlin": 126,
-        "Objective-C": 38
-      },
-      "settled": false
-    },
-    "admissionsathi": {
-      "push": "2026-12-26T22:14:32Z",
-      "languages": {
-        "TypeScript": 14106724,
-        "JavaScript": 540448,
-        "Python": 63324,
-        "CSS": 14078,
-        "Shell": 3450
-      },
-      "settled": false
-    },
     "Eduverse": {
-      "push": "2026-12-26T21:56:38Z",
+      "push": "2026-12-26T23:17:02Z",
       "languages": {
         "Dart": 11407415,
-        "TypeScript": 11287264,
+        "TypeScript": 11307605,
         "Java": 7923332,
-        "Python": 2566470,
+        "Python": 2595889,
         "JavaScript": 1302916,
         "PLpgSQL": 858233,
         "Shell": 465255,
@@ -69,6 +38,37 @@
         "Swift": 5064,
         "Dockerfile": 3846,
         "Kotlin": 2355,
+        "Objective-C": 38
+      },
+      "settled": false
+    },
+    "admissionsathi": {
+      "push": "2026-12-26T23:10:11Z",
+      "languages": {
+        "TypeScript": 14498465,
+        "JavaScript": 582005,
+        "Python": 78726,
+        "CSS": 14078,
+        "Shell": 3450
+      },
+      "settled": false
+    },
+    "nexora": {
+      "push": "2026-12-26T22:37:37Z",
+      "languages": {
+        "Java": 11472776,
+        "TypeScript": 8482004,
+        "Dart": 4346069,
+        "Shell": 1020577,
+        "HCL": 267322,
+        "Python": 179989,
+        "PLpgSQL": 160340,
+        "JavaScript": 137415,
+        "CSS": 13173,
+        "Swift": 3389,
+        "HTML": 1531,
+        "Ruby": 1389,
+        "Kotlin": 126,
         "Objective-C": 38
       },
       "settled": false

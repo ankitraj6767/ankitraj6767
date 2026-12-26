@@ -25,31 +25,31 @@
 <text x="868" y="43" text-anchor="end" fill="#9eb6d4" font-size="19">UTC</text>
 <text x="32" y="89" text-anchor="start" fill="#eef6ff" font-size="20">Nexora</text>
 <text x="32" y="119" text-anchor="start" fill="#abc4e1" font-size="20">2026-12-26</text>
-<text x="316" y="89" text-anchor="start" fill="#eef6ff" font-size="20">Eduverse</text>
+<text x="316" y="89" text-anchor="start" fill="#eef6ff" font-size="20">admissionsathi</text>
 <text x="316" y="119" text-anchor="start" fill="#abc4e1" font-size="20">2026-12-26</text>
-<text x="600" y="89" text-anchor="start" fill="#eef6ff" font-size="20">admissionsathi</text>
+<text x="600" y="89" text-anchor="start" fill="#eef6ff" font-size="20">Eduverse</text>
 <text x="600" y="119" text-anchor="start" fill="#abc4e1" font-size="20">2026-12-26</text>
-<rect x="32.00" y="150" width="342.98" height="17" rx="0" fill="#71f0d0"/><rect x="32.00" y="150" width="342.98" height="17" rx="0" fill="url(#bevel)"/>
+<rect x="32.00" y="150" width="344.48" height="17" rx="0" fill="#71f0d0"/><rect x="32.00" y="150" width="344.48" height="17" rx="0" fill="url(#bevel)"/>
 <circle cx="39" cy="209" r="7" fill="#71f0d0"/>
 <text x="58" y="216" text-anchor="start" fill="#eef6ff" font-size="21">TypeScript</text>
-<text x="271" y="216" text-anchor="end" fill="#71f0d0" font-size="21">41.0%</text>
-<rect x="374.98" y="150" width="183.54" height="17" rx="0" fill="#7fb2ff"/><rect x="374.98" y="150" width="183.54" height="17" rx="0" fill="url(#bevel)"/>
+<text x="271" y="216" text-anchor="end" fill="#71f0d0" font-size="21">41.2%</text>
+<rect x="376.48" y="150" width="183.43" height="17" rx="0" fill="#7fb2ff"/><rect x="376.48" y="150" width="183.43" height="17" rx="0" fill="url(#bevel)"/>
 <circle cx="323" cy="209" r="7" fill="#7fb2ff"/>
 <text x="342" y="216" text-anchor="start" fill="#eef6ff" font-size="21">Dart</text>
-<text x="555" y="216" text-anchor="end" fill="#7fb2ff" font-size="21">22.0%</text>
-<rect x="558.53" y="150" width="176.73" height="17" rx="0" fill="#bbabff"/><rect x="558.53" y="150" width="176.73" height="17" rx="0" fill="url(#bevel)"/>
+<text x="555" y="216" text-anchor="end" fill="#7fb2ff" font-size="21">21.9%</text>
+<rect x="559.90" y="150" width="176.38" height="17" rx="0" fill="#bbabff"/><rect x="559.90" y="150" width="176.38" height="17" rx="0" fill="url(#bevel)"/>
 <circle cx="607" cy="209" r="7" fill="#bbabff"/>
 <text x="626" y="216" text-anchor="start" fill="#eef6ff" font-size="21">Java</text>
 <text x="839" y="216" text-anchor="end" fill="#bbabff" font-size="21">21.1%</text>
-<rect x="735.26" y="150" width="42.18" height="17" rx="0" fill="#ffb875"/><rect x="735.26" y="150" width="42.18" height="17" rx="0" fill="url(#bevel)"/>
+<rect x="736.28" y="150" width="41.91" height="17" rx="0" fill="#ffb875"/><rect x="736.28" y="150" width="41.91" height="17" rx="0" fill="url(#bevel)"/>
 <circle cx="39" cy="260" r="7" fill="#ffb875"/>
 <text x="58" y="267" text-anchor="start" fill="#eef6ff" font-size="21">JavaScript</text>
 <text x="271" y="267" text-anchor="end" fill="#ffb875" font-size="21">5.0%</text>
-<rect x="777.44" y="150" width="39.38" height="17" rx="0" fill="#ff98b4"/><rect x="777.44" y="150" width="39.38" height="17" rx="0" fill="url(#bevel)"/>
+<rect x="778.19" y="150" width="39.02" height="17" rx="0" fill="#ff98b4"/><rect x="778.19" y="150" width="39.02" height="17" rx="0" fill="url(#bevel)"/>
 <circle cx="323" cy="260" r="7" fill="#ff98b4"/>
 <text x="342" y="267" text-anchor="start" fill="#eef6ff" font-size="21">PLpgSQL</text>
 <text x="555" y="267" text-anchor="end" fill="#ff98b4" font-size="21">4.7%</text>
-<rect x="816.82" y="150" width="51.18" height="17" rx="0" fill="#8296af"/><rect x="816.82" y="150" width="51.18" height="17" rx="0" fill="url(#bevel)"/>
+<rect x="817.21" y="150" width="50.79" height="17" rx="0" fill="#8296af"/><rect x="817.21" y="150" width="50.79" height="17" rx="0" fill="url(#bevel)"/>
 <circle cx="607" cy="260" r="7" fill="#8296af"/>
 <text x="626" y="267" text-anchor="start" fill="#eef6ff" font-size="21">Other</text>
 <text x="839" y="267" text-anchor="end" fill="#8296af" font-size="21">6.1%</text>

@@ -25,18 +25,18 @@
   "private_count": 40,
   "projects": {
     "nexora": {
-      "push": "2026-12-26T21:19:43Z",
+      "push": "2026-12-26T22:19:22Z",
       "languages": {
-        "Java": 11119412,
-        "TypeScript": 7797247,
-        "Dart": 3950820,
-        "Shell": 1018030,
+        "Java": 11225451,
+        "TypeScript": 8200794,
+        "Dart": 4086649,
+        "Shell": 1020577,
         "HCL": 267322,
-        "Python": 169084,
+        "Python": 176827,
         "PLpgSQL": 160340,
         "JavaScript": 137415,
         "CSS": 13173,
-        "Swift": 3029,
+        "Swift": 3389,
         "HTML": 1531,
         "Ruby": 1389,
         "Kotlin": 126,
@@ -45,20 +45,20 @@
       "settled": false
     },
     "admissionsathi": {
-      "push": "2026-12-26T21:17:59Z",
+      "push": "2026-12-26T22:14:32Z",
       "languages": {
-        "TypeScript": 13660780,
-        "JavaScript": 441393,
-        "Python": 42657,
+        "TypeScript": 14106724,
+        "JavaScript": 540448,
+        "Python": 63324,
         "CSS": 14078,
         "Shell": 3450
       },
       "settled": false
     },
     "Eduverse": {
-      "push": "2026-12-26T20:50:17Z",
+      "push": "2026-12-26T21:56:38Z",
       "languages": {
-        "Dart": 11394389,
+        "Dart": 11407415,
         "TypeScript": 11287264,
         "Java": 7923332,
         "Python": 2566470,

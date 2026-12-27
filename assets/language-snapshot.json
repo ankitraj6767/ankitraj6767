@@ -25,10 +25,10 @@
   "private_count": 40,
   "projects": {
     "admissionsathi": {
-      "push": "2026-12-27T02:19:14Z",
+      "push": "2026-12-27T03:05:42Z",
       "languages": {
-        "TypeScript": 14957598,
-        "JavaScript": 651561,
+        "TypeScript": 15134305,
+        "JavaScript": 677410,
         "Python": 85757,
         "CSS": 14235,
         "Shell": 3450
@@ -36,13 +36,13 @@
       "settled": false
     },
     "Eduverse": {
-      "push": "2026-12-27T02:07:18Z",
+      "push": "2026-12-27T02:46:42Z",
       "languages": {
         "Dart": 11434772,
-        "TypeScript": 11337127,
+        "TypeScript": 11343088,
         "Java": 7923332,
-        "Python": 2595889,
-        "JavaScript": 1306300,
+        "Python": 2626892,
+        "JavaScript": 1310244,
         "PLpgSQL": 858233,
         "Shell": 465255,
         "CSS": 43954,

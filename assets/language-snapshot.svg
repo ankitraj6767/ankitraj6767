@@ -29,28 +29,28 @@
 <text x="316" y="119" text-anchor="start" fill="#abc4e1" font-size="20">2026-12-27</text>
 <text x="600" y="89" text-anchor="start" fill="#eef6ff" font-size="20">Nexora</text>
 <text x="600" y="119" text-anchor="start" fill="#abc4e1" font-size="20">2026-12-26</text>
-<rect x="32.00" y="150" width="355.67" height="17" rx="0" fill="#71f0d0"/><rect x="32.00" y="150" width="355.67" height="17" rx="0" fill="url(#bevel)"/>
+<rect x="32.00" y="150" width="355.55" height="17" rx="0" fill="#71f0d0"/><rect x="32.00" y="150" width="355.55" height="17" rx="0" fill="url(#bevel)"/>
 <circle cx="39" cy="209" r="7" fill="#71f0d0"/>
 <text x="58" y="216" text-anchor="start" fill="#eef6ff" font-size="21">TypeScript</text>
 <text x="271" y="216" text-anchor="end" fill="#71f0d0" font-size="21">42.5%</text>
-<rect x="387.67" y="150" width="178.91" height="17" rx="0" fill="#7fb2ff"/><rect x="387.67" y="150" width="178.91" height="17" rx="0" fill="url(#bevel)"/>
+<rect x="387.55" y="150" width="178.85" height="17" rx="0" fill="#7fb2ff"/><rect x="387.55" y="150" width="178.85" height="17" rx="0" fill="url(#bevel)"/>
 <circle cx="323" cy="209" r="7" fill="#7fb2ff"/>
 <text x="342" y="216" text-anchor="start" fill="#eef6ff" font-size="21">Dart</text>
 <text x="555" y="216" text-anchor="end" fill="#7fb2ff" font-size="21">21.4%</text>
-<rect x="566.59" y="150" width="171.48" height="17" rx="0" fill="#bbabff"/><rect x="566.59" y="150" width="171.48" height="17" rx="0" fill="url(#bevel)"/>
+<rect x="566.40" y="150" width="171.42" height="17" rx="0" fill="#bbabff"/><rect x="566.40" y="150" width="171.42" height="17" rx="0" fill="url(#bevel)"/>
 <circle cx="607" cy="209" r="7" fill="#bbabff"/>
 <text x="626" y="216" text-anchor="start" fill="#eef6ff" font-size="21">Java</text>
 <text x="839" y="216" text-anchor="end" fill="#bbabff" font-size="21">20.5%</text>
-<rect x="738.07" y="150" width="43.29" height="17" rx="0" fill="#ffb875"/><rect x="738.07" y="150" width="43.29" height="17" rx="0" fill="url(#bevel)"/>
+<rect x="737.83" y="150" width="43.27" height="17" rx="0" fill="#ffb875"/><rect x="737.83" y="150" width="43.27" height="17" rx="0" fill="url(#bevel)"/>
 <circle cx="39" cy="260" r="7" fill="#ffb875"/>
 <text x="58" y="267" text-anchor="start" fill="#eef6ff" font-size="21">JavaScript</text>
 <text x="271" y="267" text-anchor="end" fill="#ffb875" font-size="21">5.2%</text>
-<rect x="781.36" y="150" width="37.01" height="17" rx="0" fill="#ff98b4"/><rect x="781.36" y="150" width="37.01" height="17" rx="0" fill="url(#bevel)"/>
+<rect x="781.10" y="150" width="36.99" height="17" rx="0" fill="#ff98b4"/><rect x="781.10" y="150" width="36.99" height="17" rx="0" fill="url(#bevel)"/>
 <circle cx="323" cy="260" r="7" fill="#ff98b4"/>
 <text x="342" y="267" text-anchor="start" fill="#eef6ff" font-size="21">PLpgSQL</text>
 <text x="555" y="267" text-anchor="end" fill="#ff98b4" font-size="21">4.4%</text>
-<rect x="818.36" y="150" width="49.64" height="17" rx="0" fill="#8296af"/><rect x="818.36" y="150" width="49.64" height="17" rx="0" fill="url(#bevel)"/>
+<rect x="818.09" y="150" width="49.91" height="17" rx="0" fill="#8296af"/><rect x="818.09" y="150" width="49.91" height="17" rx="0" fill="url(#bevel)"/>
 <circle cx="607" cy="260" r="7" fill="#8296af"/>
 <text x="626" y="267" text-anchor="start" fill="#eef6ff" font-size="21">Other</text>
-<text x="839" y="267" text-anchor="end" fill="#8296af" font-size="21">5.9%</text>
+<text x="839" y="267" text-anchor="end" fill="#8296af" font-size="21">6.0%</text>
 </g></g></svg>

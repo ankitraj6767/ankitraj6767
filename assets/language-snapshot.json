@@ -28,7 +28,7 @@
       "push": "2026-12-27T04:06:51Z",
       "languages": {
         "Dart": 11434772,
-        "TypeScript": 11343088,
+        "TypeScript": 11363010,
         "Java": 7923332,
         "Python": 2626892,
         "JavaScript": 1310244,
@@ -40,7 +40,7 @@
         "Kotlin": 2355,
         "Objective-C": 38
       },
-      "settled": false
+      "settled": true
     },
     "admissionsathi": {
       "push": "2026-12-27T03:05:42Z",

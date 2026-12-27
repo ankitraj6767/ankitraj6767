@@ -25,7 +25,7 @@
   "private_count": 40,
   "projects": {
     "Eduverse": {
-      "push": "2026-12-27T04:06:51Z",
+      "push": "2026-12-27T05:58:01Z",
       "languages": {
         "Dart": 11434772,
         "TypeScript": 11363010,
@@ -40,7 +40,7 @@
         "Kotlin": 2355,
         "Objective-C": 38
       },
-      "settled": true
+      "settled": false
     },
     "admissionsathi": {
       "push": "2026-12-27T03:05:42Z",

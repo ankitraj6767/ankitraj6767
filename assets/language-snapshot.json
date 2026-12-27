@@ -25,18 +25,18 @@
   "private_count": 40,
   "projects": {
     "nexora": {
-      "push": "2026-12-27T20:19:57Z",
+      "push": "2026-12-27T21:19:07Z",
       "languages": {
-        "Java": 11616452,
-        "TypeScript": 8740440,
-        "Dart": 4449377,
-        "Shell": 1051799,
+        "Java": 11839874,
+        "TypeScript": 9060011,
+        "Dart": 4641461,
+        "Shell": 1055060,
         "HCL": 267322,
-        "Python": 180482,
+        "Python": 205170,
         "PLpgSQL": 160340,
         "JavaScript": 137415,
         "CSS": 13173,
-        "Swift": 3389,
+        "Swift": 4619,
         "HTML": 1531,
         "Ruby": 1389,
         "Kotlin": 126,
@@ -44,14 +44,25 @@
       },
       "settled": false
     },
+    "admissionsathi": {
+      "push": "2026-12-27T21:17:33Z",
+      "languages": {
+        "TypeScript": 16018597,
+        "JavaScript": 809826,
+        "Python": 114120,
+        "CSS": 14235,
+        "Shell": 3450
+      },
+      "settled": false
+    },
     "Eduverse": {
-      "push": "2026-12-27T20:17:07Z",
+      "push": "2026-12-27T21:16:51Z",
       "languages": {
         "Dart": 11532817,
-        "TypeScript": 11429603,
+        "TypeScript": 11436276,
         "Java": 8006330,
         "Python": 2781247,
-        "JavaScript": 1317641,
+        "JavaScript": 1321744,
         "PLpgSQL": 858233,
         "Shell": 465255,
         "CSS": 43954,
@@ -59,17 +70,6 @@
         "Dockerfile": 3846,
         "Kotlin": 2355,
         "Objective-C": 38
-      },
-      "settled": false
-    },
-    "admissionsathi": {
-      "push": "2026-12-27T20:06:51Z",
-      "languages": {
-        "TypeScript": 15594025,
-        "JavaScript": 768723,
-        "Python": 92776,
-        "CSS": 14235,
-        "Shell": 3450
       },
       "settled": false
     },

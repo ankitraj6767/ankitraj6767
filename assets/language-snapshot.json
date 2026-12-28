@@ -24,19 +24,8 @@
   ],
   "private_count": 40,
   "projects": {
-    "admissionsathi": {
-      "push": "2026-12-28T01:19:33Z",
-      "languages": {
-        "TypeScript": 18184359,
-        "JavaScript": 844302,
-        "Python": 371893,
-        "CSS": 14235,
-        "Shell": 3450
-      },
-      "settled": false
-    },
     "Eduverse": {
-      "push": "2026-12-28T01:03:03Z",
+      "push": "2026-12-28T02:19:54Z",
       "languages": {
         "Dart": 11614910,
         "TypeScript": 11439281,
@@ -50,6 +39,17 @@
         "Dockerfile": 3846,
         "Kotlin": 2355,
         "Objective-C": 38
+      },
+      "settled": false
+    },
+    "admissionsathi": {
+      "push": "2026-12-28T01:41:29Z",
+      "languages": {
+        "TypeScript": 18570801,
+        "JavaScript": 844302,
+        "Python": 423197,
+        "CSS": 14235,
+        "Shell": 3450
       },
       "settled": false
     },

@@ -25,23 +25,23 @@
   "private_count": 40,
   "projects": {
     "admissionsathi": {
-      "push": "2026-12-27T23:07:09Z",
+      "push": "2026-12-28T00:31:37Z",
       "languages": {
-        "TypeScript": 17088531,
+        "TypeScript": 17707770,
         "JavaScript": 844302,
-        "Python": 222205,
+        "Python": 296149,
         "CSS": 14235,
         "Shell": 3450
       },
       "settled": false
     },
     "Eduverse": {
-      "push": "2026-12-27T23:04:28Z",
+      "push": "2026-12-28T00:17:00Z",
       "languages": {
-        "Dart": 11532817,
+        "Dart": 11614910,
         "TypeScript": 11436276,
         "Java": 8014548,
-        "Python": 2781247,
+        "Python": 2829301,
         "JavaScript": 1321744,
         "PLpgSQL": 858233,
         "Shell": 465255,
@@ -56,22 +56,22 @@
     "nexora": {
       "push": "2026-12-27T23:04:12Z",
       "languages": {
-        "Java": 12094370,
-        "TypeScript": 9954958,
-        "Dart": 5050188,
+        "Java": 12113459,
+        "TypeScript": 10066824,
+        "Dart": 5107895,
         "Shell": 1058854,
         "HCL": 267322,
-        "Python": 211399,
+        "Python": 213126,
         "PLpgSQL": 160340,
         "JavaScript": 137415,
         "CSS": 13173,
-        "Swift": 6019,
+        "Swift": 6916,
         "HTML": 1531,
         "Ruby": 1389,
         "Kotlin": 126,
         "Objective-C": 38
       },
-      "settled": false
+      "settled": true
     },
     "ledgerpro": {
       "push": "2026-12-24T18:15:36Z",

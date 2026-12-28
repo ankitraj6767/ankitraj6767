@@ -25,9 +25,9 @@
   "private_count": 40,
   "projects": {
     "Eduverse": {
-      "push": "2026-12-28T02:19:54Z",
+      "push": "2026-12-28T03:09:44Z",
       "languages": {
-        "Dart": 11614910,
+        "Dart": 11631329,
         "TypeScript": 11439281,
         "Java": 8014548,
         "Python": 2829301,
@@ -51,7 +51,7 @@
         "CSS": 14235,
         "Shell": 3450
       },
-      "settled": false
+      "settled": true
     },
     "nexora": {
       "push": "2026-12-27T23:04:12Z",

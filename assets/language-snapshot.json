@@ -25,14 +25,14 @@
   "private_count": 40,
   "projects": {
     "nexora": {
-      "push": "2026-12-28T18:17:47Z",
+      "push": "2026-12-28T19:19:22Z",
       "languages": {
-        "Java": 12113459,
-        "TypeScript": 10066824,
-        "Dart": 5107895,
+        "Java": 12159807,
+        "TypeScript": 10226411,
+        "Dart": 5149490,
         "Shell": 1058854,
         "HCL": 267322,
-        "Python": 213126,
+        "Python": 218005,
         "PLpgSQL": 160340,
         "JavaScript": 137415,
         "CSS": 13173,
@@ -60,7 +60,7 @@
         "Kotlin": 2355,
         "Objective-C": 38
       },
-      "settled": false
+      "settled": true
     },
     "admissionsathi": {
       "push": "2026-12-28T01:41:29Z",

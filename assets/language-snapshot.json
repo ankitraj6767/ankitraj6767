@@ -25,11 +25,11 @@
   "private_count": 40,
   "projects": {
     "Eduverse": {
-      "push": "2026-12-29T20:19:28Z",
+      "push": "2026-12-29T21:18:40Z",
       "languages": {
-        "Dart": 11737077,
+        "Dart": 11739918,
         "TypeScript": 11516011,
-        "Java": 8039388,
+        "Java": 8055165,
         "Python": 3055643,
         "JavaScript": 1331248,
         "PLpgSQL": 858233,
@@ -46,7 +46,7 @@
       "push": "2026-12-29T20:14:05Z",
       "languages": {
         "Java": 12260940,
-        "TypeScript": 10507489,
+        "TypeScript": 10507529,
         "Dart": 5342616,
         "Shell": 1058860,
         "HCL": 267322,
@@ -60,18 +60,18 @@
         "Kotlin": 126,
         "Objective-C": 38
       },
-      "settled": false
+      "settled": true
     },
     "admissionsathi": {
       "push": "2026-12-29T20:08:45Z",
       "languages": {
-        "TypeScript": 18571660,
+        "TypeScript": 18622824,
         "JavaScript": 844302,
         "Python": 423197,
         "CSS": 14235,
         "Shell": 3450
       },
-      "settled": false
+      "settled": true
     },
     "ledgerpro": {
       "push": "2026-12-24T18:15:36Z",

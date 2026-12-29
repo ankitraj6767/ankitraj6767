@@ -27,13 +27,13 @@
     "admissionsathi": {
       "push": "2026-12-29T02:17:10Z",
       "languages": {
-        "TypeScript": 18570801,
+        "TypeScript": 18571660,
         "JavaScript": 844302,
         "Python": 423197,
         "CSS": 14235,
         "Shell": 3450
       },
-      "settled": false
+      "settled": true
     },
     "nexora": {
       "push": "2026-12-28T21:40:10Z",

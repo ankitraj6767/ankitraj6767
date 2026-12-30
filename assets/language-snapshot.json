@@ -25,13 +25,13 @@
   "private_count": 40,
   "projects": {
     "Eduverse": {
-      "push": "2026-12-30T19:13:28Z",
+      "push": "2026-12-30T20:17:25Z",
       "languages": {
         "Dart": 11968592,
-        "TypeScript": 11591460,
-        "Java": 8113168,
+        "TypeScript": 11599887,
+        "Java": 8116330,
         "Python": 3110556,
-        "JavaScript": 1331314,
+        "JavaScript": 1336755,
         "PLpgSQL": 858233,
         "Shell": 465255,
         "CSS": 43954,
@@ -46,8 +46,8 @@
       "push": "2026-12-30T19:12:47Z",
       "languages": {
         "Java": 12260940,
-        "TypeScript": 10507529,
-        "Dart": 5342616,
+        "TypeScript": 10529780,
+        "Dart": 5349112,
         "Shell": 1058860,
         "HCL": 267322,
         "Python": 239851,
@@ -60,7 +60,7 @@
         "Kotlin": 126,
         "Objective-C": 38
       },
-      "settled": false
+      "settled": true
     },
     "admissionsathi": {
       "push": "2026-12-29T20:08:45Z",

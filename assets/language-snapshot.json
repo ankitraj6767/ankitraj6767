@@ -24,11 +24,31 @@
   ],
   "private_count": 40,
   "projects": {
-    "Eduverse": {
-      "push": "2026-12-31T02:07:18Z",
+    "nexora": {
+      "push": "2026-12-31T03:05:50Z",
       "languages": {
-        "Dart": 11986493,
-        "TypeScript": 11610058,
+        "Java": 12349006,
+        "TypeScript": 10541433,
+        "Dart": 5373538,
+        "Shell": 1058860,
+        "HCL": 267322,
+        "Python": 239972,
+        "PLpgSQL": 160340,
+        "JavaScript": 137415,
+        "CSS": 13173,
+        "Swift": 7450,
+        "HTML": 1531,
+        "Ruby": 1389,
+        "Kotlin": 126,
+        "Objective-C": 38
+      },
+      "settled": false
+    },
+    "Eduverse": {
+      "push": "2026-12-31T02:58:33Z",
+      "languages": {
+        "Dart": 11990946,
+        "TypeScript": 11614032,
         "Java": 8123463,
         "Python": 3110556,
         "JavaScript": 1336755,
@@ -38,26 +58,6 @@
         "Swift": 5064,
         "Dockerfile": 3846,
         "Kotlin": 2355,
-        "Objective-C": 38
-      },
-      "settled": false
-    },
-    "nexora": {
-      "push": "2026-12-31T01:32:15Z",
-      "languages": {
-        "Java": 12260940,
-        "TypeScript": 10529780,
-        "Dart": 5349112,
-        "Shell": 1058860,
-        "HCL": 267322,
-        "Python": 239851,
-        "PLpgSQL": 160340,
-        "JavaScript": 137415,
-        "CSS": 13173,
-        "Swift": 7450,
-        "HTML": 1531,
-        "Ruby": 1389,
-        "Kotlin": 126,
         "Objective-C": 38
       },
       "settled": false

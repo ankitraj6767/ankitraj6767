@@ -25,11 +25,11 @@
   "private_count": 40,
   "projects": {
     "nexora": {
-      "push": "2026-12-31T03:05:50Z",
+      "push": "2026-12-31T04:03:55Z",
       "languages": {
         "Java": 12349006,
-        "TypeScript": 10541433,
-        "Dart": 5373538,
+        "TypeScript": 10554785,
+        "Dart": 5483262,
         "Shell": 1058860,
         "HCL": 267322,
         "Python": 239972,
@@ -45,7 +45,7 @@
       "settled": false
     },
     "Eduverse": {
-      "push": "2026-12-31T02:58:33Z",
+      "push": "2026-12-31T03:59:11Z",
       "languages": {
         "Dart": 11990946,
         "TypeScript": 11614032,

@@ -25,7 +25,7 @@
   "private_count": 40,
   "projects": {
     "Eduverse": {
-      "push": "2026-12-31T06:30:23Z",
+      "push": "2026-12-31T07:19:16Z",
       "languages": {
         "Dart": 12001555,
         "TypeScript": 11614032,
@@ -43,7 +43,7 @@
       "settled": false
     },
     "nexora": {
-      "push": "2026-12-31T05:21:15Z",
+      "push": "2026-12-31T06:48:07Z",
       "languages": {
         "Java": 12349006,
         "TypeScript": 10568533,
@@ -60,7 +60,7 @@
         "Kotlin": 126,
         "Objective-C": 38
       },
-      "settled": true
+      "settled": false
     },
     "admissionsathi": {
       "push": "2026-12-29T20:08:45Z",

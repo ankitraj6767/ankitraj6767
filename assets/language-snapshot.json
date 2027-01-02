@@ -25,11 +25,11 @@
   "private_count": 40,
   "projects": {
     "Eduverse": {
-      "push": "2027-01-02T14:19:23Z",
+      "push": "2027-01-02T14:43:14Z",
       "languages": {
         "Dart": 12006119,
         "TypeScript": 11614032,
-        "Java": 8127986,
+        "Java": 8167337,
         "Python": 3110556,
         "JavaScript": 1336755,
         "PLpgSQL": 858233,
@@ -43,11 +43,11 @@
       "settled": false
     },
     "nexora": {
-      "push": "2027-01-02T14:12:11Z",
+      "push": "2027-01-02T14:42:09Z",
       "languages": {
         "Java": 12721752,
-        "TypeScript": 11342027,
-        "Dart": 6049449,
+        "TypeScript": 11427724,
+        "Dart": 6078474,
         "Shell": 1058860,
         "HCL": 267322,
         "Python": 241391,
@@ -63,7 +63,7 @@
       "settled": false
     },
     "admissionsathi": {
-      "push": "2026-12-29T20:08:45Z",
+      "push": "2027-01-02T14:25:13Z",
       "languages": {
         "TypeScript": 18622824,
         "JavaScript": 844302,
@@ -71,7 +71,7 @@
         "CSS": 14235,
         "Shell": 3450
       },
-      "settled": true
+      "settled": false
     },
     "ledgerpro": {
       "push": "2026-12-24T18:15:36Z",

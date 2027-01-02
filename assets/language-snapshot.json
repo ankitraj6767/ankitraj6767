@@ -24,28 +24,8 @@
   ],
   "private_count": 40,
   "projects": {
-    "nexora": {
-      "push": "2027-01-02T13:17:33Z",
-      "languages": {
-        "Java": 12653184,
-        "TypeScript": 11109020,
-        "Dart": 5906080,
-        "Shell": 1058860,
-        "HCL": 267322,
-        "Python": 241083,
-        "PLpgSQL": 160340,
-        "JavaScript": 139681,
-        "CSS": 13173,
-        "Swift": 7450,
-        "HTML": 1531,
-        "Ruby": 1389,
-        "Kotlin": 126,
-        "Objective-C": 38
-      },
-      "settled": false
-    },
     "Eduverse": {
-      "push": "2026-12-31T07:33:01Z",
+      "push": "2027-01-02T14:19:23Z",
       "languages": {
         "Dart": 12006119,
         "TypeScript": 11614032,
@@ -60,7 +40,27 @@
         "Kotlin": 2355,
         "Objective-C": 38
       },
-      "settled": true
+      "settled": false
+    },
+    "nexora": {
+      "push": "2027-01-02T14:12:11Z",
+      "languages": {
+        "Java": 12721752,
+        "TypeScript": 11342027,
+        "Dart": 6049449,
+        "Shell": 1058860,
+        "HCL": 267322,
+        "Python": 241391,
+        "PLpgSQL": 160340,
+        "JavaScript": 139681,
+        "CSS": 13173,
+        "Swift": 7450,
+        "HTML": 1531,
+        "Ruby": 1389,
+        "Kotlin": 126,
+        "Objective-C": 38
+      },
+      "settled": false
     },
     "admissionsathi": {
       "push": "2026-12-29T20:08:45Z",

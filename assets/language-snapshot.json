@@ -25,7 +25,7 @@
   "private_count": 40,
   "projects": {
     "nexora": {
-      "push": "2026-12-31T10:44:07Z",
+      "push": "2027-01-02T10:19:27Z",
       "languages": {
         "Java": 12379134,
         "TypeScript": 10664193,
@@ -42,7 +42,7 @@
         "Kotlin": 126,
         "Objective-C": 38
       },
-      "settled": true
+      "settled": false
     },
     "Eduverse": {
       "push": "2026-12-31T07:33:01Z",
